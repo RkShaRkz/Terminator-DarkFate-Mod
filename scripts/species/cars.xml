@@ -3860,7 +3860,7 @@
     <Cell ss:StyleID="s94"><Data ss:Type="String">models\vehicles\armor_damage_indicator\armor_damage_crtl_panhard.model </Data></Cell>
     <Cell ss:StyleID="s94"><Data ss:Type="Number">98</Data></Cell>
     <Cell ss:StyleID="s77"><Data ss:Type="String">TRUE</Data></Cell>
-    <Cell><Data ss:Type="String">0</Data></Cell>
+    <Cell><Data ss:Type="String">1</Data></Cell>
     <Cell><Data ss:Type="String">99</Data></Cell>
     <Cell ss:StyleID="Default"><Data ss:Type="String">tech/car/car_1/sound_engine.wav&lt;1-152;20-140&gt;</Data></Cell>
     <Cell ss:StyleID="Default"/>
