@@ -1,7 +1,6 @@
 - make truck (truck_transport, cars.xml) be able to tow heavy platforms			-DONE
 - make ammo truck (truck_ammunition, cars.xml) be able to tow heavy platforms		-DONE
 - make fuel truck (truck_fuel, cars.xml) be able to tow heavy platforms			-DONE
-- make stryker (Fnd_stryker, cars.xml) be able to tow everything			-DONE	-BROKEN
 - make M113 (Fnd_m113, tanks.xml) be able to tow heavy platforms			-DONE	-BROKEN
 - make bradley (Fnd_bradley, tanks.xml) be able to tow heavy platforms			-DONE	-BROKEN
 - make abrams (Fnd_abrams, tanks.xml) be able to tow everything				-DONE	-NEEDS ADJUSTING
@@ -22,8 +21,8 @@ TODO:
 
 
 BUGS
-- stryker has trouble picking up light artillery (1)
-- stryker has trouble picking up the supply trailer (3)
+- stryker has trouble picking up light artillery (1)					-UNDONE, he can't carry anything :/
+- stryker has trouble picking up the supply trailer (3)					-UNDONE, he can't carry anything :/
 
 - m113 has trouble picking up light artillery (1)
 - bradley has trouble picking up light artillery (1)
