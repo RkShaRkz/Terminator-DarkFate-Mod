@@ -30,7 +30,5 @@ BUGS
 - bradley has trouble picking up light artillery (1)					-UNDONE, he can't carry anything :/
 - bradley has trouble picking up heavy artillery (2)					-UNDONE, he can't carry anything :/
 
-- abrams has trouble picking up the supply trailer (3)
-- m109 has trouble picking up light artillery (1)
-
+- abrams has trouble picking up the supply trailer (3)					-UNDONE, he can't carry them
 
