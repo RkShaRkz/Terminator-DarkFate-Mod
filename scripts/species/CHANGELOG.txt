@@ -32,3 +32,5 @@ BUGS
 
 - abrams has trouble picking up the supply trailer (3)					-UNDONE, he can't carry them
 
+- m109 has trouble picking up light artillery (1)					-UNDONE, he can't carry anything :/
+- m109 has trouble picking up heavy artillery (2)					-UNDONE, he can't carry anything :/
