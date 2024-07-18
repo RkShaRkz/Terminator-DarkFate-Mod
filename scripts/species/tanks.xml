@@ -1833,7 +1833,7 @@
     <Cell ss:StyleID="s64"><Data ss:Type="String">models\vehicles\armor_damage_indicator\armor_damage_int_heavy_guntruck.model </Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="Number">100</Data></Cell>
     <Cell ss:StyleID="s72"><Data ss:Type="String">TRUE</Data></Cell>
-    <Cell><Data ss:Type="String">2</Data></Cell>
+    <Cell><Data ss:Type="String">3</Data></Cell>
     <Cell><Data ss:Type="String">99</Data></Cell>
     <Cell ss:StyleID="s119"/>
     <Cell ss:StyleID="s119"><Data ss:Type="String">tech/tank/tank_4/sound_chassis.wav&lt;40-170;30-150&gt;</Data></Cell>

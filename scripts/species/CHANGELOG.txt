@@ -7,6 +7,16 @@
 - make abrams (Fnd_abrams, tanks.xml) be able to tow everything				-DONE	-NEEDS ADJUSTING
 - make M109 (Fnd_m109, tanks.xml) be able to tow heavy platforms			-DONE	-BROKEN
 
+- artillery rocket system (Fnd_HIMARS, cars.xml) isn't set to carry light artillery	-DONE
+- cartel tank (Cartel_panhard, cars.xml) isn't set to carry light artillery		-DONE
+- integrator tank (Int_tank) isn't set to carry everything				-DONE
+- sherman tank (Sherman) isn't set to carry heavy artillery				-DONE
+- integrator technical (Int_guntruck, cars.xml) isn't set to carry everything		-DONE
+
+- interogator heavy technical (Int_heavy_guntruck, tanks.xml) to carry everything	-DONE
+
+
+
 TODO:
 - make stryker shoot-outable (so passengers can shoot from it)				-???
 - int_dozer carry something?
@@ -22,8 +32,4 @@ BUGS
 - abrams has trouble picking up the supply trailer (3)
 - m109 has trouble picking up light artillery (1)
 
-- artillery rocket system (Fnd_HIMARS, cars.xml) isn't set to carry light artillery	-DONE
-- cartel tank (Cartel_panhard, cars.xml) isn't set to carry light artillery		-DONE
-- integrator tank (Int_tank) isn't set to carry everything				-DONE
-- sherman tank (Sherman) isn't set to carry heavy artillery				-DONE
-- integrator heavy technical (Int_guntruck, cars.xml) isn't set to carry everything	-DONE
+
