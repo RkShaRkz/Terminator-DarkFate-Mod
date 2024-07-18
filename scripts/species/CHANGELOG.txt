@@ -14,14 +14,12 @@
 - integrator technical (Int_guntruck, cars.xml) isn't set to carry everything		-DONE
 
 - interogator heavy technical (Int_heavy_guntruck, tanks.xml) to carry everything	-DONE
-
+- int_dozer (Int_dozer, tanks.xml) to carry everything					-DONE
 
 
 TODO:
 - make stryker shoot-outable (so passengers can shoot from it)				-???
-- int_dozer carry something?
-- int_heavy_guntruck carry something?
-- Int_heavy_guntruck_tractor ?
+
 
 BUGS
 - stryker has trouble picking up light artillery (1)
