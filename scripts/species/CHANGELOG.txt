@@ -23,4 +23,4 @@ BUGS
 - cartel tank isn't set to carry light artillery				-DONE
 - integrator tank (Int_tank) isn't set to carry everything			-DONE
 - sherman tank isn't set to carry heavy artillery				-DONE
-- integrator heavy technical isn't set to carry everything
+- integrator heavy technical isn't set to carry everything			-DONE
