@@ -1410,7 +1410,7 @@
     <Cell ss:StyleID="s73"><Data ss:Type="String">2</Data></Cell>
     <Cell ss:StyleID="s64"><Data ss:Type="String">7</Data></Cell>
     <Cell ss:StyleID="s64"/>
-    <Cell ss:StyleID="s64"><Data ss:Type="String">tractor,hasCaptain</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">hasCaptain</Data></Cell>
     <Cell ss:Index="25" ss:StyleID="s64"/>
     <Cell ss:StyleID="s101"><Data ss:Type="String">100</Data></Cell>
     <Cell ss:StyleID="s72"><Data ss:Type="String">90</Data></Cell>
@@ -1492,7 +1492,7 @@
     <Cell ss:StyleID="s64"><Data ss:Type="String">models\vehicles\armor_damage_indicator\armor_damage_m113.model </Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="Number">100</Data></Cell>
     <Cell ss:StyleID="s72"><Data ss:Type="String">TRUE</Data></Cell>
-    <Cell><Data ss:Type="String">2</Data></Cell>
+    <Cell><Data ss:Type="String">0</Data></Cell>
     <Cell><Data ss:Type="String">99</Data></Cell>
     <Cell ss:StyleID="s119"><Data ss:Type="String">tech/tank/m113/sound_engine.wav&lt;1-150;0-100&gt;</Data></Cell>
     <Cell ss:StyleID="s119"><Data ss:Type="String">tech/tank/m113/sound_chassis.wav&lt;40-170;30-150&gt;</Data></Cell>
