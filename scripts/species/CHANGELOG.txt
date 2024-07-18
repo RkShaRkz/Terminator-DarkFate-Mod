@@ -20,7 +20,7 @@ BUGS
 - m109 has trouble picking up light artillery (1)
 
 - artillery rocket system (Fnd_HIMARS) isn't set to carry light artillery	-DONE
-- cartel tank isn't set to carry light artillery				-DONE
+- cartel tank (Cartel_panhard) isn't set to carry light artillery		-DONE
 - integrator tank (Int_tank) isn't set to carry everything			-DONE
-- sherman tank isn't set to carry heavy artillery				-DONE
-- integrator heavy technical isn't set to carry everything			-DONE
+- sherman tank (Sherman) isn't set to carry heavy artillery			-DONE
+- integrator heavy technical (Int_guntruck) isn't set to carry everything	-DONE
