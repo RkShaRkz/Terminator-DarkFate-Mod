@@ -1,10 +1,7 @@
 - make truck (truck_transport, cars.xml) be able to tow heavy platforms			-DONE
 - make ammo truck (truck_ammunition, cars.xml) be able to tow heavy platforms		-DONE
 - make fuel truck (truck_fuel, cars.xml) be able to tow heavy platforms			-DONE
-- make M113 (Fnd_m113, tanks.xml) be able to tow heavy platforms			-DONE	-BROKEN
-- make bradley (Fnd_bradley, tanks.xml) be able to tow heavy platforms			-DONE	-BROKEN
-- make abrams (Fnd_abrams, tanks.xml) be able to tow everything				-DONE	-NEEDS ADJUSTING
-- make M109 (Fnd_m109, tanks.xml) be able to tow heavy platforms			-DONE	-BROKEN
+- make abrams (Fnd_abrams, tanks.xml) be able to tow heavy platforms			-DONE
 
 - artillery rocket system (Fnd_HIMARS, cars.xml) isn't set to carry light artillery	-DONE
 - cartel tank (Cartel_panhard, cars.xml) isn't set to carry light artillery		-DONE
