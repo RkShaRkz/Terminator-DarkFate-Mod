@@ -1600,7 +1600,7 @@
     <Cell ss:StyleID="s80"><Data ss:Type="String">4</Data></Cell>
     <Cell ss:StyleID="s80"><Data ss:Type="String">11</Data></Cell>
     <Cell ss:StyleID="s71"/>
-    <Cell ss:StyleID="s77"><Data ss:Type="String">tractor,hasCaptain</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">tractor,hasCaptain,passengersSeeAround</Data></Cell>
     <Cell ss:StyleID="s71"/>
     <Cell ss:StyleID="s71"/>
     <Cell><Data ss:Type="Number">120</Data></Cell>

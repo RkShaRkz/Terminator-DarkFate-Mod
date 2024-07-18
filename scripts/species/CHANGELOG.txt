@@ -8,4 +8,4 @@
 - make M109 (Fnd_m109, tanks.xml) be able to tow heavy platforms		-DONE
 
 TODO:
-- make stryker shoot-outable (so passengers can shoot from it)
+- make stryker shoot-outable (so passengers can shoot from it)			-???
