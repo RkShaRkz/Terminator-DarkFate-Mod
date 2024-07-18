@@ -19,7 +19,7 @@ BUGS
 - abrams has trouble picking up the supply trailer (3)
 - m109 has trouble picking up light artillery (1)
 
-- artillery rocket system (himar?) isn't set to carry light artillery
+- artillery rocket system (Fnd_HIMARS) isn't set to carry light artillery	-DONE
 - cartel tank isn't set to carry light artillery				-DONE
 - integrator tank isn't set to carry everything
 - sherman tank isn't set to carry heavy artillery
