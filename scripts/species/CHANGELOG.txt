@@ -15,6 +15,7 @@
 
 TODO:
 - make stryker shoot-outable (so passengers can shoot from it)				-???
+- cartel tank should be able to carry some troops
 
 
 BUGS
