@@ -1,0 +1,1015 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Dmitriy Babkin</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2023-05-30T10:59:19Z</LastSaved>
+  <Version>14.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <Colors>
+   <Color>
+    <Index>16</Index>
+    <RGB>#8080FF</RGB>
+   </Color>
+   <Color>
+    <Index>17</Index>
+    <RGB>#802060</RGB>
+   </Color>
+   <Color>
+    <Index>18</Index>
+    <RGB>#FFFFC0</RGB>
+   </Color>
+   <Color>
+    <Index>19</Index>
+    <RGB>#A0E0E0</RGB>
+   </Color>
+   <Color>
+    <Index>20</Index>
+    <RGB>#600080</RGB>
+   </Color>
+   <Color>
+    <Index>22</Index>
+    <RGB>#0080C0</RGB>
+   </Color>
+   <Color>
+    <Index>23</Index>
+    <RGB>#C0C0FF</RGB>
+   </Color>
+   <Color>
+    <Index>33</Index>
+    <RGB>#69FFFF</RGB>
+   </Color>
+   <Color>
+    <Index>36</Index>
+    <RGB>#A6CAF0</RGB>
+   </Color>
+   <Color>
+    <Index>37</Index>
+    <RGB>#CC9CCC</RGB>
+   </Color>
+   <Color>
+    <Index>39</Index>
+    <RGB>#E3E3E3</RGB>
+   </Color>
+   <Color>
+    <Index>42</Index>
+    <RGB>#339933</RGB>
+   </Color>
+   <Color>
+    <Index>43</Index>
+    <RGB>#999933</RGB>
+   </Color>
+   <Color>
+    <Index>44</Index>
+    <RGB>#996633</RGB>
+   </Color>
+   <Color>
+    <Index>45</Index>
+    <RGB>#996666</RGB>
+   </Color>
+   <Color>
+    <Index>48</Index>
+    <RGB>#3333CC</RGB>
+   </Color>
+   <Color>
+    <Index>49</Index>
+    <RGB>#336666</RGB>
+   </Color>
+   <Color>
+    <Index>52</Index>
+    <RGB>#663300</RGB>
+   </Color>
+   <Color>
+    <Index>55</Index>
+    <RGB>#424242</RGB>
+   </Color>
+  </Colors>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>13890</WindowHeight>
+  <WindowWidth>32760</WindowWidth>
+  <WindowTopX>32760</WindowTopX>
+  <WindowTopY>32760</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#C0C0C0"/>
+   <Interior ss:Color="#A6A6A6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#F4F4F4" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s75">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s76">
+   <Font ss:FontName="Arial Unicode MS" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s77">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s78">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s79">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s81">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#75923C" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s82">
+   <Font ss:FontName="Arial Unicode MS" x:CharSet="204" x:Family="Swiss"
+    ss:Color="#C0C0C0"/>
+   <Interior ss:Color="#A6A6A6" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s83">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s84">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s85">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FF0000"/>
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s86">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#00B050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s87">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat ss:Format="Fixed"/>
+  </Style>
+  <Style ss:ID="s88">
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s89">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s90">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s91">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s92">
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s93">
+   <Interior ss:Color="#CCFFCC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s94">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+  </Style>
+  <Style ss:ID="s95">
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s96">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s97">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#339933" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s98">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s99">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s100">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s101">
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s102">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s103">
+   <Font ss:FontName="Arial Unicode MS" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s104">
+   <Font ss:FontName="Arial Unicode MS" x:CharSet="204" x:Family="Swiss"
+    ss:Color="#C0C0C0"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s105">
+   <Borders>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s106">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s107">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s108">
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="helicopters">
+  <Table ss:ExpandedColumnCount="275" ss:ExpandedRowCount="56" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="53.25"
+   ss:DefaultRowHeight="12.5625">
+   <Column ss:StyleID="s63" ss:Width="152.25"/>
+   <Column ss:StyleID="s62" ss:Width="30"/>
+   <Column ss:StyleID="s62" ss:Width="83.25" ss:Span="1"/>
+   <Column ss:Index="5" ss:StyleID="s62" ss:Width="104.25" ss:Span="1"/>
+   <Column ss:Index="7" ss:StyleID="s62" ss:Width="62.25"/>
+   <Column ss:StyleID="s62" ss:Width="83.25"/>
+   <Column ss:StyleID="s62" ss:Width="74.25"/>
+   <Column ss:StyleID="s62" ss:Width="77.25"/>
+   <Column ss:StyleID="s62" ss:Width="123"/>
+   <Column ss:StyleID="s62" ss:Width="87"/>
+   <Column ss:StyleID="s62" ss:Width="83.25"/>
+   <Column ss:StyleID="s64" ss:Width="81" ss:Span="2"/>
+   <Column ss:Index="17" ss:StyleID="s65" ss:Width="123"/>
+   <Column ss:StyleID="s62" ss:Width="83.25"/>
+   <Column ss:StyleID="s62" ss:Width="77.25" ss:Span="2"/>
+   <Column ss:Index="22" ss:StyleID="s62" ss:Width="39"/>
+   <Column ss:StyleID="s62" ss:Width="38.25"/>
+   <Column ss:StyleID="s62" ss:Width="39"/>
+   <Column ss:StyleID="s62" ss:Width="27"/>
+   <Column ss:StyleID="s62" ss:Width="48"/>
+   <Column ss:StyleID="s64" ss:Width="62.25"/>
+   <Column ss:StyleID="s64" ss:Width="102"/>
+   <Column ss:StyleID="s64" ss:Width="107.25"/>
+   <Column ss:StyleID="s64" ss:Width="108"/>
+   <Column ss:StyleID="s64" ss:Width="62.25"/>
+   <Column ss:StyleID="s64" ss:Width="50.25"/>
+   <Column ss:StyleID="s64" ss:Width="77.25"/>
+   <Column ss:StyleID="s64" ss:Width="105"/>
+   <Column ss:StyleID="s64" ss:Width="267"/>
+   <Column ss:StyleID="s64" ss:Width="27"/>
+   <Column ss:StyleID="s64" ss:Width="48"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="425.25"/>
+   <Column ss:StyleID="s62" ss:Width="518.25"/>
+   <Column ss:StyleID="s66" ss:Width="63"/>
+   <Column ss:StyleID="s66" ss:Width="81"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="167.25"/>
+   <Column ss:StyleID="s62" ss:Width="44.25"/>
+   <Column ss:StyleID="s62" ss:Width="62.25"/>
+   <Column ss:StyleID="s62" ss:Width="89.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="99"/>
+   <Column ss:StyleID="s62" ss:Width="143.25" ss:Span="4"/>
+   <Column ss:Index="52" ss:StyleID="s62" ss:Width="243"/>
+   <Column ss:StyleID="s62" ss:Width="87"/>
+   <Column ss:StyleID="s62" ss:Width="75"/>
+   <Column ss:StyleID="s62" ss:Width="63"/>
+   <Column ss:StyleID="s62" ss:Width="104.25"/>
+   <Column ss:Index="58" ss:StyleID="s62" ss:Width="144"/>
+   <Column ss:StyleID="s62" ss:Width="122.25"/>
+   <Column ss:StyleID="s62" ss:Width="249"/>
+   <Column ss:StyleID="s62" ss:Width="251.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="108"/>
+   <Column ss:StyleID="s62" ss:Width="251.25" ss:Span="1"/>
+   <Column ss:Index="65" ss:StyleID="s62" ss:Width="182.25"/>
+   <Column ss:StyleID="s62" ss:Width="138"/>
+   <Column ss:StyleID="s62" ss:Width="87"/>
+   <Column ss:StyleID="s62" ss:Width="107.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="119.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="170.25"/>
+   <Column ss:StyleID="s62" ss:Width="95.25"/>
+   <Column ss:StyleID="s62" ss:Width="99"/>
+   <Column ss:StyleID="s62" ss:Width="321"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="36" ss:Span="2"/>
+   <Column ss:Index="77" ss:StyleID="s64" ss:Width="84"/>
+   <Column ss:StyleID="s62" ss:Width="83.25"/>
+   <Column ss:StyleID="s64" ss:Width="107.25"/>
+   <Column ss:StyleID="s64" ss:Width="96"/>
+   <Column ss:StyleID="s64" ss:Width="105"/>
+   <Column ss:StyleID="s62" ss:Width="144"/>
+   <Column ss:StyleID="s62" ss:Width="122.25"/>
+   <Column ss:StyleID="s62" ss:Width="171.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="69"/>
+   <Column ss:StyleID="s62" ss:Width="149.25"/>
+   <Column ss:StyleID="s62" ss:Width="138"/>
+   <Column ss:StyleID="s62" ss:Width="332.25"/>
+   <Column ss:StyleID="s62" ss:Width="59.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="69"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="77.25"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="36" ss:Span="183"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s67">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">mass</Data></Cell>
+    <Cell><Data ss:Type="String">max_acceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_deceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_vert_acceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_vert_deceleration</Data></Cell>
+    <Cell><Data ss:Type="String">max_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">max_vert_velocity</Data></Cell>
+    <Cell><Data ss:Type="String">max_vert_angle</Data></Cell>
+    <Cell><Data ss:Type="String">people_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">capacity_ammo_recharger</Data></Cell>
+    <Cell><Data ss:Type="String">fuel_tank_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">fuel_consumption</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">cost</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">cp_cost</Data></Cell>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">supply_cost</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;Сколько суплая получит игрок, если разберет юнит</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">supply_consumption</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;Сколько тратить юнит при переходе по глобальной карте в день</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">supply_capacity</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;На сколько повышается максимальный лимит саплая игрока, если у игрока в гарнизоне есть такой юнит</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">crushable_class</Data></Cell>
+    <Cell><Data ss:Type="String">crusher_class</Data></Cell>
+    <Cell><Data ss:Type="String">passable_type</Data></Cell>
+    <Cell><Data ss:Type="String">abilities</Data></Cell>
+    <Cell><Data ss:Type="String">perks</Data></Cell>
+    <Cell><Data ss:Type="String">defence</Data></Cell>
+    <Cell><Data ss:Type="String">hide </Data></Cell>
+    <Cell><Data ss:Type="String">land_time</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">vision_radius</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">detection_radius_stay</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">detection_radius_move</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">detection_radius_shoot</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">sprite_type</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">unit_class</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">line_of_fire_rank</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">spares</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">reaction_blackboard</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">guns</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">gun_slots</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;указываются дефолтные слоты, которые есть по умолчанию</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">gun_mounts</Data></Cell>
+    <Cell><Data ss:Type="String">ammunition </Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">cost_of_dead</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">command_points</Data></Cell>
+    <Cell><Data ss:Type="String">modules</Data></Cell>
+    <Cell><Data ss:Type="String">category</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">driving_class</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">crew_upgrade_preset</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">hover_image_enemy</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">hover_image_player</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hover_image_ally</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hover_image_neutral</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hover_image_abandoned</Data></Cell>
+    <Cell><Data ss:Type="String">mesh</Data></Cell>
+    <Cell><Data ss:Type="String">voice_state</Data></Cell>
+    <Cell><Data ss:Type="String">infogramm_type</Data></Cell>
+    <Cell><Data ss:Type="String">destroy_flash</Data></Cell>
+    <Cell><Data ss:Type="String">landing_effect_name</Data></Cell>
+    <Cell><Data ss:Type="String">animations</Data></Cell>
+    <Cell><Data ss:Type="String">special_animation1</Data></Cell>
+    <Cell><Data ss:Type="String">special_animation2</Data></Cell>
+    <Cell><Data ss:Type="String">open_door_animation</Data></Cell>
+    <Cell><Data ss:Type="String">close_door_animation</Data></Cell>
+    <Cell><Data ss:Type="String">unload_elapsed_time</Data></Cell>
+    <Cell><Data ss:Type="String">left_engines</Data></Cell>
+    <Cell><Data ss:Type="String">right_engines</Data></Cell>
+    <Cell><Data ss:Type="String">blades</Data></Cell>
+    <Cell><Data ss:Type="String">land_blades</Data></Cell>
+    <Cell><Data ss:Type="String">explode_damage</Data></Cell>
+    <Cell><Data ss:Type="String">explode_splash_radius</Data></Cell>
+    <Cell><Data ss:Type="String">destroy_sound</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">destroy_spot_texture</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">destroy_spot_radius</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">destroy_spot_lifetime</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">exhaust_points</Data></Cell>
+    <Cell ss:Index="77" ss:StyleID="s68"><Data ss:Type="String">exhaust_effect</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">hit_damage</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">hit_splash_radius</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">destroy_flash_intensity</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">destroy_flash_radius</Data></Cell>
+    <Cell ss:StyleID="s68"><Data ss:Type="String">destroy_flash_duration</Data></Cell>
+    <Cell><Data ss:Type="String">destroy_effect</Data></Cell>
+    <Cell><Data ss:Type="String">tech_pic</Data></Cell>
+    <Cell><Data ss:Type="String">status_pic</Data></Cell>
+    <Cell><Data ss:Type="String">garrison_pic</Data></Cell>
+    <Cell><Data ss:Type="String">preview_camera_config</Data></Cell>
+    <Cell><Data ss:Type="String">damage_indicator_model</Data></Cell>
+    <Cell><Data ss:Type="String">sort_priority</Data></Cell>
+    <Cell><Data ss:Type="String">sound_engine</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">sound_chassis</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Lgn_HK_aerial</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell><Data ss:Type="Number">40</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="Number">41</Data><Comment
+      ss:Author="dieman"><ss:Data xmlns="http://www.w3.org/TR/REC-html40"><B><Font
+         html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+         html:Color="#000000">dieman:</Font></B><Font html:Face="Tahoma"
+        x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">&#10;246</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="Number">30</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">800</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">4000</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">4500</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">1000</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">1000</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">50000</Data></Cell>
+    <Cell ss:Index="20"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">medium</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">noRefuel,empVulnerable,noFuelIndication</Data></Cell>
+    <Cell ss:Index="27"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">round</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">aircraft</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">infantry,light_vehicle,medium_vehicle,tank,heavy_vehicle</Data></Cell>
+    <Cell ss:StyleID="s62"/>
+    <Cell ss:StyleID="s62"/>
+    <Cell><Data ss:Type="String">HK_aerial_gun,HK_aerial_nurs,HK_aerial_flare</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">ammo_plasma_mg_hc:3000,missile_plasma_ffar:34,light_flare:60</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">HK_aerial_base</Data></Cell>
+    <Cell ss:Index="44" ss:StyleID="s76"><Data ss:Type="String">heli</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">Lgn_repair_drones</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">UnitTypeIcon\vehicle_enemy</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">UnitTypeIcon\vehicle_player</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_ally</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_neutral</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_abandoned</Data></Cell>
+    <Cell><Data ss:Type="String">models/vehicles/lgn_flyer.model</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">hk_aerial</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">heli</Data></Cell>
+    <Cell><Data ss:Type="String">yes</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">hellicopter_landing</Data></Cell>
+    <Cell ss:Index="58"><Data ss:Type="String">lgn_flyer_anim_legs_open</Data></Cell>
+    <Cell><Data ss:Type="String">lgn_flyer_anim_legs_close</Data></Cell>
+    <Cell ss:Index="62"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">engine_rear_left:90,engine_front_left:90:30</Data></Cell>
+    <Cell><Data ss:Type="String">engine_rear_right:90,engine_front_right:90:30</Data></Cell>
+    <Cell><Data ss:Type="String">blade_1:x,blade_2:x,blade_3:x,blade_4:x</Data></Cell>
+    <Cell ss:Index="67"><Data ss:Type="String">2-15:he200 ap120,25-35:he900 7:ap200 25-35:fl300</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">blast/destroy_sound/3.wav</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="String">decals/a_vehicle_burned_1.material</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">390</Data></Cell>
+    <Cell><Data ss:Type="String">exhaustsmoke01,exhaustsmoke02,exhaustsmoke03,exhaustsmoke04</Data></Cell>
+    <Cell ss:Index="77" ss:StyleID="s90"/>
+    <Cell><Data ss:Type="String">2-15:he200 ap120</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="Number">0.7</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="String">destruction_helicopter</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">vehicles_icons_small\lgn_flyer</Data></Cell>
+    <Cell><Data ss:Type="String">vertolet_mi24</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">vehicles_icons_big\lgn_flyer</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">preview_config/flyers_1.config</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">models\vehicles\armor_damage_indicator\armor_damage_lgn_flyer.model </Data></Cell>
+    <Cell><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">tech/helicopter/hk_aerial_chasis.wav&lt;1-150;0-100&gt;</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_blackhawk</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s93"><Data ss:Type="Number">41</Data><Comment
+      ss:Author="dieman"><ss:Data xmlns="http://www.w3.org/TR/REC-html40"><B><Font
+         html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+         html:Color="#000000">dieman:</Font></B><Font html:Face="Tahoma"
+        x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">&#10;246</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s94"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">1363</Data></Cell>
+    <Cell ss:StyleID="s95"><Data ss:Type="Number">0.875</Data><Comment
+      ss:Author="Rainbow"><ss:Data xmlns="http://www.w3.org/TR/REC-html40"><B><Font
+         html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+         html:Color="#000000">KryaK:</Font></B><Font html:Face="Tahoma"
+        x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">&#10;9,7</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">4000</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">2450</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">4000</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">1000</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">50000</Data></Cell>
+    <Cell ss:Index="20"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">medium</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">noUpgrades</Data></Cell>
+    <Cell ss:Index="27"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">round</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">helicopter</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">infantry,light_vehicle,medium_vehicle,tank,heavy_vehicle</Data></Cell>
+    <Cell ss:StyleID="s62"/>
+    <Cell ss:StyleID="s62"/>
+    <Cell><Data ss:Type="String">mi24_flare,uh1_minigun,uh60_atgm</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">light_flare:60,ammo_762x51_mg:2000,missile_agm114:8</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">blackhawk_base</Data></Cell>
+    <Cell ss:Index="44" ss:StyleID="s76"><Data ss:Type="String">heli</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_pilots</Data></Cell>
+    <Cell ss:Index="47" ss:StyleID="s84"><Data ss:Type="String">UnitTypeIcon\vehicle_enemy</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">UnitTypeIcon\vehicle_player</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_ally</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_neutral</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_abandoned</Data></Cell>
+    <Cell ss:StyleID="s96"><Data ss:Type="String">models/vehicles/heli_blackhawk_v2.model</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">on_heli1</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">heli</Data></Cell>
+    <Cell><Data ss:Type="String">yes</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">hellicopter_landing</Data></Cell>
+    <Cell ss:Index="60"><Data ss:Type="String">fnd_uh60_anim_hatch_open</Data></Cell>
+    <Cell><Data ss:Type="String">fnd_uh60_anim_hatch_close</Data></Cell>
+    <Cell ss:Index="65" ss:StyleID="s97"><Data ss:Type="String">blade_1:z,blade_2:y</Data></Cell>
+    <Cell ss:StyleID="s97"><Data ss:Type="String">land_blade_1:z,land_blade_2:y</Data></Cell>
+    <Cell><Data ss:Type="String">2-15:he200 ap120</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">blast/destroy_sound/3.wav</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="String">decals/a_vehicle_burned_1.material</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="Number">390</Data></Cell>
+    <Cell><Data ss:Type="String">exhaustsmoke01,exhaustsmoke02,exhaustsmoke03,exhaustsmoke04</Data></Cell>
+    <Cell ss:Index="77" ss:StyleID="s90"><Data ss:Type="String">exhaust_tank</Data></Cell>
+    <Cell><Data ss:Type="String">2-15:he200 ap120</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="Number">0.7</Data></Cell>
+    <Cell><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="String">destruction_helicopter</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="String">vehicles_icons_small\fnd_blackhawk</Data></Cell>
+    <Cell><Data ss:Type="String">vertolet_mi24</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">vehicles_icons_big\fnd_blackhawk</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">preview_config/flyers_1.config</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">models\vehicles\armor_damage_indicator\armor_damage_fnd_blackhawk.model </Data></Cell>
+    <Cell><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">tech/helicopter/heli1/sound_chassis.wav&lt;1-150;0-100&gt;</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">tech/helicopter/heli1/sound_engine.wav&lt;1-150;0-100&gt;</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15" ss:StyleID="s96">
+    <Cell ss:StyleID="s99"><Data ss:Type="String">Res_Iroquois</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s101"><Data ss:Type="Number">41</Data><Comment
+      ss:Author="dieman"><ss:Data xmlns="http://www.w3.org/TR/REC-html40"><B><Font
+         html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+         html:Color="#000000">dieman:</Font></B><Font html:Face="Tahoma"
+        x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">&#10;246</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s102"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">1363</Data></Cell>
+    <Cell ss:StyleID="s101"><Data ss:Type="Number">0.875</Data><Comment
+      ss:Author="Rainbow"><ss:Data xmlns="http://www.w3.org/TR/REC-html40"><B><Font
+         html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+         html:Color="#000000">KryaK:</Font></B><Font html:Face="Tahoma"
+        x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">&#10;9,7</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s103"><Data ss:Type="Number">4000</Data></Cell>
+    <Cell ss:StyleID="s103"><Data ss:Type="Number">3500</Data></Cell>
+    <Cell ss:StyleID="s103"><Data ss:Type="Number">4000</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">1000</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">50000</Data></Cell>
+    <Cell ss:Index="20"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">medium</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s62"><Data ss:Type="String">noUpgrades</Data></Cell>
+    <Cell ss:Index="27" ss:StyleID="s78"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">round</Data></Cell>
+    <Cell ss:StyleID="s103"><Data ss:Type="String">helicopter</Data></Cell>
+    <Cell ss:StyleID="s103"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s103"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">infantry,light_vehicle,medium_vehicle,tank,heavy_vehicle</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell><Data ss:Type="String">uh1_ffar,uh1_minigun</Data></Cell>
+    <Cell><Data ss:Type="String">missile_hydra70:38,ammo_762x51_mg:2000</Data></Cell>
+    <Cell ss:StyleID="s104"><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s104"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s105"><Data ss:Type="String">uh1_base</Data></Cell>
+    <Cell ss:Index="44" ss:StyleID="s103"><Data ss:Type="String">heli</Data></Cell>
+    <Cell ss:StyleID="s106"><Data ss:Type="String">Res_technicians</Data></Cell>
+    <Cell ss:StyleID="s106"><Data ss:Type="String">technicians_heli_crew</Data></Cell>
+    <Cell ss:StyleID="s107"><Data ss:Type="String">UnitTypeIcon\vehicle_enemy</Data></Cell>
+    <Cell ss:StyleID="s107"><Data ss:Type="String">UnitTypeIcon\vehicle_player</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_ally</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_neutral</Data></Cell>
+    <Cell ss:StyleID="s85"><Data ss:Type="String">UnitTypeIcon\vehicle_abandoned</Data></Cell>
+    <Cell><Data ss:Type="String">models/vehicles/res_uh-1_v1.model</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">on_heli2</Data></Cell>
+    <Cell ss:StyleID="s103"><Data ss:Type="String">heli</Data></Cell>
+    <Cell><Data ss:Type="String">yes</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">hellicopter_landing</Data></Cell>
+    <Cell ss:Index="60" ss:StyleID="s83"><Data ss:Type="String">uh1_hach_open</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">uh1_hach_close</Data></Cell>
+    <Cell ss:Index="65"><Data ss:Type="String">blade_1:z,blade_2:y</Data></Cell>
+    <Cell><Data ss:Type="String">land_blade_1:z,land_blade_2:y</Data></Cell>
+    <Cell><Data ss:Type="String">2-15:he200 ap120</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">blast/destroy_sound/3.wav</Data></Cell>
+    <Cell ss:StyleID="s108"><Data ss:Type="String">decals/a_vehicle_burned_1.material</Data></Cell>
+    <Cell ss:StyleID="s98"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s98"><Data ss:Type="Number">390</Data></Cell>
+    <Cell><Data ss:Type="String">exhaustsmoke01,exhaustsmoke02</Data></Cell>
+    <Cell ss:Index="77" ss:StyleID="s90"><Data ss:Type="String">exhaust_tank</Data></Cell>
+    <Cell><Data ss:Type="String">2-15:he200 ap120</Data></Cell>
+    <Cell ss:StyleID="s100"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">0.7</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s91"><Data ss:Type="String">destruction_helicopter</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">vehicles_icons_small\uh_10</Data></Cell>
+    <Cell><Data ss:Type="String">vertolet_mi24</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">vehicles_icons_big\uh_10</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">preview_config/flyers_1.config</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">models\vehicles\armor_damage_indicator\armor_damage_crtl_uh10.model </Data></Cell>
+    <Cell><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">tech/helicopter/heli3/sound_chassis.wav&lt;1-150;0-100&gt;</Data></Cell>
+    <Cell ss:StyleID="s90"><Data ss:Type="String">tech/helicopter/heli2/sound_engine.wav&lt;1-150;0-100&gt;</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+    <Cell ss:Index="77" ss:StyleID="Default"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+    <Cell ss:Index="72" ss:StyleID="s64"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:Index="70" ss:StyleID="s91"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>1</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>61</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>6</ActiveRow>
+     <ActiveCol>63</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
