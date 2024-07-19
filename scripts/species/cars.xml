@@ -3758,15 +3758,15 @@
     <Cell ss:StyleID="s72"><Data ss:Type="String">2</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="String">5</Data></Cell>
     <Cell ss:StyleID="s73"><Data ss:Type="String">heavy</Data></Cell>
-    <Cell ss:StyleID="s74"><Data ss:Type="String">1.5</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">3</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="String">9.5</Data></Cell>
-    <Cell ss:StyleID="s75"><Data ss:Type="String">11.2</Data><Comment
+    <Cell ss:StyleID="s75"><Data ss:Type="String">13.2</Data><Comment
       ss:Author="dieman"><ss:Data xmlns="http://www.w3.org/TR/REC-html40"><B><Font
          html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
          html:Color="#000000">dieman:</Font></B><Font html:Face="Tahoma"
         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">&#10;96 - 60 миль - 30%</Font></ss:Data></Comment></Cell>
     <Cell ss:StyleID="s75"><Data ss:Type="String">0.7</Data></Cell>
-    <Cell ss:StyleID="s71"><Data ss:Type="String">5.55</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">10</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="String">1.5</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="String">1.5</Data></Cell>
     <Cell ss:StyleID="s76"><Data ss:Type="Number">3</Data></Cell>
