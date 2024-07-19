@@ -153,10 +153,10 @@
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">taos_shop_2</Data></Cell>
-    <Cell ss:StyleID="s66"/>
-    <Cell ss:StyleID="s65"/>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Lgn_rev, Lgn_repair_drones, Int_erasers, Int_smashers, Int_harvesters</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Sherman:2, Lgn_tank</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_stryker, Res_truck_tractor@Res_truck_tractor_plasma_recoilless_gun</Data></Cell>
-    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Lgn_HK_aerial</Data></Cell>
     <Cell><Data ss:Type="String">hamvee_steel_armor_item,mount_slot_item,inf_plasma_shotgun_item,tow_slot_item,bradley_engine_upgrade_item,m113_engine_upgrade_item,heavy_twinplasma_cannon_item,res_truck_steel_armor_item,pass_trailer_steel_armor_item,inf_plasma_mg_item,fnd_stryker_carbon_armor_item,fnd_bradley_carbon_armor_item,inf_fmg172_item</Data></Cell>
    </Row>
    <Row ss:AutoFitHeight="0">
