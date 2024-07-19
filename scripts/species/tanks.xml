@@ -1063,7 +1063,7 @@
     <Cell ss:StyleID="s73"><Data ss:Type="String">1</Data></Cell>
     <Cell ss:StyleID="s64"><Data ss:Type="String">4</Data></Cell>
     <Cell ss:StyleID="s106"><Data ss:Type="String">artillery</Data></Cell>
-    <Cell ss:StyleID="s64"><Data ss:Type="String">hasCaptain,empVulnerable,noFuelIndication,noRefuel</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">noCrew,hasCaptain,empVulnerable,noFuelIndication,noRefuel</Data></Cell>
     <Cell ss:StyleID="s64"/>
     <Cell ss:StyleID="s64"/>
     <Cell ss:StyleID="s64"><Data ss:Type="Number">100</Data></Cell>

@@ -550,7 +550,7 @@
     <Cell ss:StyleID="s78"><Data ss:Type="Number">50000</Data></Cell>
     <Cell ss:Index="20"><Data ss:Type="Number">2</Data></Cell>
     <Cell><Data ss:Type="String">medium</Data></Cell>
-    <Cell ss:Index="23"><Data ss:Type="String">noRefuel,empVulnerable,noFuelIndication</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">noCrew,hasCaptain,noRefuel,empVulnerable,noFuelIndication</Data></Cell>
     <Cell ss:Index="27"><Data ss:Type="Number">250</Data></Cell>
     <Cell ss:StyleID="s79"><Data ss:Type="Number">150</Data></Cell>
     <Cell ss:StyleID="s79"><Data ss:Type="Number">250</Data></Cell>
