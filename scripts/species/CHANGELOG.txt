@@ -4,7 +4,7 @@
 - make abrams (Fnd_abrams, tanks.xml) be able to tow heavy platforms			-DONE
 
 - artillery rocket system (Fnd_HIMARS, cars.xml) isn't set to carry light artillery	-DONE
-- cartel tank (Cartel_panhard, cars.xml) isn't set to carry light artillery		-DONE
+- cartel tank (Cartel_panhard, cars.xml) can carry 8 people and refill ammo		-DONE
 - integrator tank (Int_tank) isn't set to carry everything				-DONE
 - sherman tank (Sherman) isn't set to carry heavy artillery				-DONE
 - integrator technical (Int_guntruck, cars.xml) isn't set to carry everything		-DONE
