@@ -765,6 +765,73 @@
     <Cell ss:Index="5" ss:StyleID="s70"/>
     <Cell ss:StyleID="s71"><Data ss:Type="String">mount_slot_item,mounted_plasma_hmg_item</Data></Cell>
    </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_twinplasma</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_twinplasma_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_plasma</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_plasma_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_rotary_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_railcannon</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_railcannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_cannon&amp;plasma_hmg</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6"><Data ss:Type="String">mounted_plasma_hmg_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_cannon_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">junk_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_cannon_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_abrams_ceramic_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_cannon_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_abrams_carbon_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_cannon_aps</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">abrams_active_protection_system_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_cannon_old_camo</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell><Data ss:Type="String">abrams_old_camo</Data></Cell>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">fnd_abrams_cannon_old_camo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">panhard_cannon_smoke</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">abrams_smoke_gl_item</Data></Cell>
+   </Row>
    <Row ss:Index="175" ss:AutoFitHeight="0">
     <Cell ss:Index="8" ss:StyleID="Default"/>
    </Row>
