@@ -1,0 +1,813 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Camboja</Author>
+  <LastAuthor>Dmitriy Babkin</LastAuthor>
+  <Created>2006-02-15T06:15:25Z</Created>
+  <LastSaved>2023-07-12T13:35:05Z</LastSaved>
+  <Company>Home</Company>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>6609</WindowHeight>
+  <WindowWidth>16457</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204" ss:Color="#00CCFF"/>
+   <Interior ss:Color="#000080" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s64">
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s65">
+   <Interior/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s67">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior ss:Color="#3366FF" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s70">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#333399" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Font ss:FontName="Arial Cyr" x:CharSet="204"/>
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s72">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#002060" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Описание типов боксов">
+  <Table ss:ExpandedColumnCount="8" ss:ExpandedRowCount="175" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
+   ss:DefaultRowHeight="12.535714285714285">
+   <Column ss:StyleID="s62" ss:Width="163.71428571428572"/>
+   <Column ss:StyleID="s62" ss:Width="89.142857142857139"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="112.71428571428571"/>
+   <Column ss:StyleID="s62" ss:Width="168"/>
+   <Column ss:StyleID="s62" ss:Width="288.85714285714283"/>
+   <Column ss:StyleID="s62" ss:Width="75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="327"/>
+   <Column ss:StyleID="s62" ss:Width="94.714285714285708"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s63">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">unit_sysname</Data></Cell>
+    <Cell><Data ss:Type="String">engine</Data></Cell>
+    <Cell><Data ss:Type="String">armor</Data></Cell>
+    <Cell><Data ss:Type="String">gun</Data></Cell>
+    <Cell><Data ss:Type="String">inventory_items</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_plasma</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_plasma</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_rotary_cannon_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,junk_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_plasma_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,junk_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_rotary_cannon_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,junk_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_plasma_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,junk_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_cannon_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">junk_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_rotary_cannon_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,fnd_bradley_ceramic_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_plasma_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,fnd_bradley_ceramic_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_rotary_cannon_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,fnd_bradley_ceramic_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_plasma_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,fnd_bradley_ceramic_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_cannon_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_bradley_ceramic_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_rotary_cannon_blocks</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,fnd_bradley_blocks_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_plasma_blocks</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,fnd_bradley_blocks_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_rotary_cannon_blocks</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,fnd_bradley_blocks_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_plasma_blocks</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,fnd_bradley_blocks_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_cannon_blocks</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_bradley_blocks_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_rotary_cannon_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,fnd_bradley_carbon_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_plasma_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,fnd_bradley_carbon_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_rotary_cannon_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_rotary_cannon_item,fnd_bradley_carbon_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_plasma_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">light_plasma_cannon_item,fnd_bradley_carbon_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_atgm_cannon_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_bradley_carbon_armor_item,tow_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_cannon_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">junk_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_cannon_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_bradley_ceramic_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_cannon_blocks</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_bradley_blocks_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">brd_cannon_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_bradley_carbon_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">bradley_cannon_damaged</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell><Data ss:Type="String">bradley_damaged</Data></Cell>
+    <Cell ss:Index="5"><Data ss:Type="String">fnd_bradley_cannon_damaged</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">bradley_cannon_old_camo</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_bradley</Data></Cell>
+    <Cell><Data ss:Type="String">bradley_old_camo</Data></Cell>
+    <Cell ss:Index="5"><Data ss:Type="String">fnd_bradley_cannon_old_camo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_cannon_old</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">lgn_spider_cannon_old_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">light_rotary_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_rotary_cannon_old</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">lgn_spider_rotary_cannon_old_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_atgm&amp;cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">spdr_rocket_slot_item,spdr_atgm_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_atgm&amp;cannon_old</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">lgn_spider_cannon_old_upgrade,lgn_spider_ptur_old_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_atgm&amp;rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">light_rotary_cannon_item,spdr_rocket_slot_item,spdr_atgm_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_ffar&amp;cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">spdr_rocket_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_ffar&amp;rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">light_rotary_cannon_item,spdr_rocket_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_ffar&amp;rotary_cannon_old</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">lgn_spider_rotary_cannon_old_upgrade,lgn_spider_nurs_old_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_stinger&amp;cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">spdr_rocket_slot_item,spdr_stinger_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_stinger&amp;rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">light_rotary_cannon_item,spdr_rocket_slot_item,spdr_stinger_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">spdr_slow_mainmenu</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_spider</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">lgn_spider_speed_slow</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s65"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">lgn_tank_smoke_gl</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_tank</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell><Data ss:Type="String">lgn_tank_smoke_gl</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">lgn_tank_old</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_tank</Data></Cell>
+    <Cell><Data ss:Type="String">lgn_tank_old</Data></Cell>
+    <Cell ss:Index="5"><Data ss:Type="String">lgn_tank_plasma_old</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">lgn_artillery_old</Data></Cell>
+    <Cell><Data ss:Type="String">Lgn_artillery</Data></Cell>
+    <Cell><Data ss:Type="String">lgn_artillery_old</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell><Data ss:Type="String">lgn_artillery_plasma_old</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_rotary_cannon_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_atgm&amp;cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_cannon_upgrade, Int_guntruck_ptur_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_atgm&amp;rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_rotary_cannon_upgrade, Int_guntruck_ptur_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_ffar&amp;cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_cannon_upgrade, Int_guntruck_nurs_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_ffar&amp;rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_rotary_cannon_upgrade, Int_guntruck_nurs_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_stinger&amp;cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_cannon_upgrade, Int_guntruck_stinger_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_stinger&amp;rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_rotary_cannon_upgrade, Int_guntruck_stinger_upgrade</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_gntrck_plasma_howitzer</Data></Cell>
+    <Cell><Data ss:Type="String">Int_heavy_guntruck</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Int_guntruck_plasma_howitzer</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_twinplasma</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_twinplasma_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_plasma</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_plasma_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_rotary_cannon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_rotary_cannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_railcannon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">heavy_railcannon_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_cannon&amp;plasma_hmg</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6"><Data ss:Type="String">mounted_plasma_hmg_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_cannon_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">junk_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_cannon_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_abrams_ceramic_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_cannon_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">fnd_abrams_carbon_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_cannon_aps</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="Default"/>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">abrams_active_protection_system_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_cannon_old_camo</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell><Data ss:Type="String">abrams_old_camo</Data></Cell>
+    <Cell ss:StyleID="s65"/>
+    <Cell><Data ss:Type="String">fnd_abrams_cannon_old_camo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">abrms_cannon_smoke</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_abrams</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s65"/>
+    <Cell ss:Index="6"><Data ss:Type="String">abrams_smoke_gl_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">m113_damaged</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell><Data ss:Type="String">fnd_m113_damaged</Data></Cell>
+    <Cell ss:Index="5"><Data ss:Type="String">fnd_m113_hmg_turret_damaged</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">m113_old_camo</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell><Data ss:Type="String">fnd_m113_old_camo</Data></Cell>
+    <Cell ss:Index="5"><Data ss:Type="String">fnd_m113_hmg_turret_old_camo</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_atgm_launcher</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mounted_atgm_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_plasma_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_plasma_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_minigun</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_minigun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_gl_mk19</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_gl_mk19_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">m113_plasma_hmg</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mounted_plasma_hmg_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">m113_hmg_junk</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">junk_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">m113_hmg_carbon</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">m113_carbon_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">m113_hmg_ceramic</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s68"><Data ss:Type="String">m113_ceramic_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">m109_atgm_launcher</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mounted_atgm_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">m109_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">m109_plasma_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_plasma_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">m109_minigun</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_minigun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">m109_gl_mk19</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_gl_mk19_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">m109_plasma_hmg</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mounted_plasma_hmg_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s73"><Data ss:Type="String">m109_hmg_old_camo</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_m109</Data></Cell>
+    <Cell><Data ss:Type="String">m109_old_camo</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"><Data ss:Type="String">fnd_m109_hmg_old_camo</Data></Cell>
+    <Cell ss:StyleID="s71"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">dozer_hmg_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">mount_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_atgm_launcher</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mount_slot_item,mounted_atgm_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_plasma_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_plasma_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_minigun</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_minigun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_gl_mk19</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_gl_mk19_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">dozer_plasma_hmg</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mount_slot_item,mounted_plasma_hmg_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">dozer_hmg_steel_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">dozer_steel_armor_item,mount_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">dozer_hmg_steel_engine_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell><Data ss:Type="String">dozer_engine_upgrade</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">dozer_steel_armor_item,mount_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">dozer_hmg_junk_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">junk_armor_item,mount_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">dozer_steel_armor</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">dozer_steel_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">dozer_cage_steel_armor</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">dozer_cage_steel_armor_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">dozer_cage_steel_armor_hmg_engine</Data></Cell>
+    <Cell><Data ss:Type="String">Res_dozer</Data></Cell>
+    <Cell><Data ss:Type="String">dozer_engine_upgrade</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">dozer_cage_steel_armor_item,mount_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Int_tank_atgm_launcher</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mounted_atgm_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Int_tank_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Int_tank_plasma_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_plasma_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Int_tank_minigun</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_minigun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Int_tank_gl_mk19</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mounted_gl_mk19_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Int_tank_plasma_hmg</Data></Cell>
+    <Cell><Data ss:Type="String">Int_tank</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mounted_plasma_hmg_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">int_dozer_hmg_upgrade</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="6"><Data ss:Type="String">mount_slot_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">int_dozer_atgm_launcher</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mount_slot_item,mounted_atgm_launcher_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">int_dozer_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">int_dozer_plasma_recoilless_gun</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_plasma_recoilless_gun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">int_dozer_minigun</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_minigun_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">int_dozer_gl_mk19</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">mount_slot_item,mounted_gl_mk19_item</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s70"><Data ss:Type="String">int_dozer_plasma_hmg</Data></Cell>
+    <Cell><Data ss:Type="String">Int_dozer</Data></Cell>
+    <Cell ss:Index="5" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">mount_slot_item,mounted_plasma_hmg_item</Data></Cell>
+   </Row>
+   <Row ss:Index="175" ss:AutoFitHeight="0">
+    <Cell ss:Index="8" ss:StyleID="Default"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <PaperSizeIndex>9</PaperSizeIndex>
+    <HorizontalResolution>600</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>67</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>1</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+     <ActiveRow>1</ActiveRow>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>92</ActiveRow>
+     <ActiveCol>4</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
