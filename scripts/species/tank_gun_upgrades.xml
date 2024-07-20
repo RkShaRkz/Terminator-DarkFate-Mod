@@ -2499,6 +2499,335 @@
     <Cell ss:StyleID="s84"/>
    </Row>
    <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_twinplasma_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+        html:Color="#000000">&#10;соответствует 72 (45 миль) на трассе</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">panhard_twinplasma</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ammo_plasma_cg:1000,ammo_762x51:2200,heavy_sg:16</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_small\fnd_abrams_twinplasma</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_big\fnd_abrams_twinplasma</Data></Cell>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_plasma_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+        html:Color="#000000">&#10;соответствует 72 (45 миль) на трассе</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">panhard_plasma</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ammo_gun_plasma:40,ammo_762x51:2200,heavy_sg:16</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_small\fnd_abrams_heavyplasma</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_big\fnd_abrams_heavyplasma</Data></Cell>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_rotary_cannon_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+        html:Color="#000000">&#10;соответствует 72 (45 миль) на трассе</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">panhard_rotary_cannon</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">shell_30hei:500, shell_30du:500,ammo_762x51:2200,heavy_sg:16</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_small\fnd_abrams_rotarycannon</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_big\fnd_abrams_rotarycannon</Data></Cell>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_railcannon_upgrade</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+        html:Color="#000000">&#10;соответствует 72 (45 миль) на трассе</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">panhard_railcannon</Data></Cell>
+    <Cell ss:StyleID="s96"><Data ss:Type="String">ammo_gun_railcannon:12,ammo_762x51:2200,heavy_sg:16</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_small\fnd_abrams_railcannon</Data></Cell>
+    <Cell ss:StyleID="s83"><Data ss:Type="String">vehicles_icons_big\fnd_abrams_railcannon</Data></Cell>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12.28125">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_atgm_launcher</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="27" ss:StyleID="s97"/>
+    <Cell ss:Index="29" ss:StyleID="s93"><Data ss:Type="String">panhard_atgm_launcher</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ADD missile_tow:3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12.28125">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="27" ss:StyleID="s97"/>
+    <Cell ss:Index="29" ss:StyleID="s93"><Data ss:Type="String">panhard_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ADD inf_spg_heat:10, inf_spg_he2:10</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12.28125">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_plasma_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="27" ss:StyleID="s97"/>
+    <Cell ss:Index="29" ss:StyleID="s93"><Data ss:Type="String">panhard_plasma_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">ADD inf_spg_plasma:12</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12.28125">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_minigun</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="27" ss:StyleID="s97"/>
+    <Cell ss:Index="29" ss:StyleID="s93"><Data ss:Type="String">panhard_minigun</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ADD ammo_762x51_mg:1200</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="12.28125">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_gl_mk19</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:Index="27" ss:StyleID="s97"/>
+    <Cell ss:Index="29" ss:StyleID="s93"><Data ss:Type="String">panhard_gl_mk19</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ADD ammo_40mm_mk19:150</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_plasma_hmg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+        html:Color="#000000">&#10;соответствует 72 (45 миль) на трассе</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s93"><Data ss:Type="String">panhard_plasma_hmg</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ADD ammo_plasma_mg_hc:300</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_active_protection_system</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+        html:Color="#000000">&#10;соответствует 72 (45 миль) на трассе</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s93"><Data ss:Type="String">active_protection_system</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ADD muss_ammo:30</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">cartel_panhard_smoke_gl</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Cartel_panhard</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s71"><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="8" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="8"
+        html:Color="#000000">&#10;соответствует 72 (45 миль) на трассе</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s77"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s80"/>
+    <Cell ss:StyleID="s93"><Data ss:Type="String">abrams_smoke_launcher_1</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">ADD heavy_sg:12</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
     <Cell ss:Index="31" ss:StyleID="s99"/>
     <Cell ss:StyleID="s99"/>
     <Cell ss:StyleID="s99"/>
