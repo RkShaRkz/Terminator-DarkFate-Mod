@@ -1,0 +1,2108 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <LastAuthor>Dmitriy Babkin</LastAuthor>
+  <Created>2005-02-26T16:04:39Z</Created>
+  <LastSaved>2023-05-19T13:26:19Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10808</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>0</WindowTopX>
+  <WindowTopY>0</WindowTopY>
+  <RefModeR1C1/>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#3333CC" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s65">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#808080" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Interior ss:Color="#000000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#CC99FF"/>
+   <Interior ss:Color="#808080" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s71">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#002060" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s75">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s76">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#808080" ss:Pattern="Solid"/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s78">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s79">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s80">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#92D050" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s81">
+   <Font ss:FontName="Arial Unicode MS" x:CharSet="204" x:Family="Swiss"/>
+  </Style>
+  <Style ss:ID="s82">
+   <Interior ss:Color="#808080" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s83">
+   <Interior/>
+  </Style>
+  <Style ss:ID="s84">
+   <Borders/>
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss"/>
+   <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s85">
+   <Font ss:FontName="Arial" x:CharSet="204" x:Family="Swiss" ss:Color="#FFFFFF"/>
+   <Interior ss:Color="#FFFFFF" ss:Pattern="Solid"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="tanks">
+  <Table ss:ExpandedColumnCount="33" ss:ExpandedRowCount="87" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="52.5"
+   ss:DefaultRowHeight="12.28125">
+   <Column ss:StyleID="s63" ss:Width="177"/>
+   <Column ss:StyleID="s64" ss:Width="598.5"/>
+   <Column ss:StyleID="s62" ss:Width="66"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="211.5"/>
+   <Column ss:StyleID="s62" ss:Width="81"/>
+   <Column ss:Index="8" ss:StyleID="s62" ss:Width="81" ss:Span="1"/>
+   <Column ss:Index="10" ss:StyleID="s62" ss:Width="219"/>
+   <Column ss:StyleID="s62" ss:Width="60"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="90"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="85.5"/>
+   <Column ss:StyleID="s62" ss:Width="154.5"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="207.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="162.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="183.75"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="173.25"/>
+   <Column ss:StyleID="s62" ss:Width="159"/>
+   <Column ss:StyleID="s62" ss:Width="57"/>
+   <Column ss:StyleID="s62" ss:Width="58.5"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="39"/>
+   <Column ss:StyleID="s62" ss:Width="327"/>
+   <Column ss:StyleID="s62" ss:Width="105"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="157.5"/>
+   <Column ss:StyleID="s62" ss:Width="105"/>
+   <Column ss:StyleID="s62" ss:Width="111"/>
+   <Column ss:StyleID="s62" ss:Width="199.5"/>
+   <Column ss:StyleID="s62" ss:Width="223.5"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="409.5" ss:Span="1"/>
+   <Column ss:Index="32" ss:StyleID="s62" ss:Width="102"/>
+   <Column ss:StyleID="s62" ss:AutoFitWidth="0" ss:Width="132"/>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell><Data ss:Type="String">sysname</Data></Cell>
+    <Cell><Data ss:Type="String">members</Data></Cell>
+    <Cell><Data ss:Type="String">category</Data></Cell>
+    <Cell><Data ss:Type="String">voices</Data></Cell>
+    <Cell><Data ss:Type="String">driving_classes</Data><Comment ss:Author="dieman"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">dieman:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;vehicle,tank,heli</Font></ss:Data></Comment></Cell>
+    <Cell><Data ss:Type="String">cost</Data></Cell>
+    <Cell><Data ss:Type="String">cp_cost</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">supply_consumption</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">supply_capacity</Data></Cell>
+    <Cell><Data ss:Type="String">reaction_blackboard</Data></Cell>
+    <Cell><Data ss:Type="String">exp_levels</Data></Cell>
+    <Cell><Data ss:Type="String">base_fighting_skill</Data></Cell>
+    <Cell><Data ss:Type="String">fighting_type</Data></Cell>
+    <Cell><Data ss:Type="String">hover_image_player</Data></Cell>
+    <Cell><Data ss:Type="String">hover_image_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">hover_image_ally</Data></Cell>
+    <Cell><Data ss:Type="String">hover_image_neutral</Data></Cell>
+    <Cell><Data ss:Type="String">hover_image_abandoned</Data></Cell>
+    <Cell><Data ss:Type="String">garrison_pic</Data></Cell>
+    <Cell><Data ss:Type="String">nationality</Data></Cell>
+    <Cell><Data ss:Type="String">sort_priority</Data></Cell>
+    <Cell><Data ss:Type="String">abilities</Data></Cell>
+    <Cell><Data ss:Type="String">perks</Data></Cell>
+    <Cell><Data ss:Type="String">detection_radius_mine</Data></Cell>
+    <Cell><Data ss:Type="String">weapon_slots_standard</Data></Cell>
+    <Cell><Data ss:Type="String">weapon_slots_special</Data></Cell>
+    <Cell><Data ss:Type="String">inventory_items</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">gun_mounts_standard</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">gun_mounts_special</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammunition</Data></Cell>
+    <Cell><Data ss:Type="String">ammunition_multiplier</Data></Cell>
+    <Cell><Data ss:Type="String">preview_config</Data></Cell>
+    <Cell><Data ss:Type="String">camo_stats</Data><Comment
+      ss:Author="Dmitriy Babkin"><ss:Data
+       xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Face="Tahoma"
+         x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">Dmitriy Babkin:</Font></B><Font
+        html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+        html:Color="#000000">&#10;используется для вывода значения маскировки в энциклопедии</Font></ss:Data></Comment></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:StyleID="s65">
+    <Cell ss:StyleID="s63"><Data ss:Type="String">#Legion</Data></Cell>
+    <Cell ss:Index="22" ss:StyleID="s68"/>
+    <Cell ss:Index="28" ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:StyleID="s69"/>
+    <Cell ss:Index="32" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Lgn_homunculus</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Lgn_homunculus:5</Data></Cell>
+    <Cell><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/homunculus_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">homunculus</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">big_robot</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\lgn_homunculus</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\lgn_homunculus</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">noSit,noLie,noRun,noHeal,noCrewCargoDamage,empVulnerable,splashFlightDisabled,additionalAmmunitionTypes,deny_enter_through_window</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">inf_rifles_NGSW-R</Data></Cell>
+    <Cell ss:Index="27" ss:StyleID="s74"><Data ss:Type="String">inf_plasma_rifle_item</Data><Comment
+      ss:Author="dieman"><ss:Data xmlns="http://www.w3.org/TR/REC-html40"><B><Font
+         html:Face="Tahoma" x:CharSet="204" x:Family="Swiss" html:Size="9"
+         html:Color="#000000">dieman:</Font></B><Font html:Face="Tahoma"
+        x:CharSet="204" x:Family="Swiss" html:Size="9" html:Color="#000000">&#10;Надо понять, смогу ли я через пресет апгрейдов снять этот итем</Font></ss:Data></Comment></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">inf_plasma_rifle</Data></Cell>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">ammo_plasma_rifle:3</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">ALL:3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">lgn_5man_2</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Lgn_wolfpack</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Lgn_wolf:4</Data></Cell>
+    <Cell><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/dog_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">robot</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\lgn_wolfpack</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\lgn_wolfpack</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s75"><Data ss:Type="String">noBuilding,noSit,noLie,noPickupGun,noHeal,fleaJump,empVulnerable</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">inf_rifles_NGSW-R</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_NGSW-R_wolf</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_68x51:2</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">ALL:2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">lgn_dogs_1</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Lgn_swarm</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Lgn_swarm:4</Data></Cell>
+    <Cell><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/drones_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">infantry,light_vehicle,medium_vehicle,heavy_vehicle,tank,helicopter,minefield</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">robot</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\lgn_drones</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\lgn_drones</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s75"><Data ss:Type="String">noSit,noLie,noPickupGun,noHeal,empVulnerable,engineer</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"><Data ss:Type="String">lgn_drones_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Lgn_rev</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Lgn_rev:3</Data></Cell>
+    <Cell><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/rev_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank,heli</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">1500</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">rev</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">robot</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\lgn_rev</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\lgn_rev</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s75"><Data ss:Type="String">noSit,noLie,crew,helijump,noCrewCargoDamage,empVulnerable,splashFlightDisabled,rusher,additionalAmmunitionTypes</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">inf_spec_rev_universal_slot,inf_spec_rev_universal_slot,inf_spec_rev_universal_slot</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String">mounted_minigun_item:3</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">inf_minigun_rev</Data></Cell>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">ammo_762x51:1.5</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">ALL:1.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">lgn_3man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Lgn_repair_drones</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Lgn_repair_drone:2</Data></Cell>
+    <Cell><Data ss:Type="String">do_not_use</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/repair_drones_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank,heli</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">robot</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">infantry_icons_small\lgn_ai</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s75"><Data ss:Type="String">noSit,noLie,noPickupGun,noHeal,empVulnerable</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"><Data ss:Type="String">default</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Lgn_rev_mainmenu</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Lgn_rev_mainmenu</Data></Cell>
+    <Cell><Data ss:Type="String">do_not_use</Data></Cell>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:Index="6"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">rev</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">robot</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\lgn_rev</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\lgn_rev</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">legion</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s75"><Data ss:Type="String">noLie,crew,helijump,noCrewCargoDamage,empVulnerable</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">inf_minigun_rev</Data></Cell>
+    <Cell ss:StyleID="s76"/>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">ammo_762x51:1.5</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">default</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">#Founders</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="4" ss:StyleID="s73"/>
+    <Cell ss:Index="13" ss:StyleID="s70"/>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_snipers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_sniper_01, Fnd_sniper_02</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_snipers_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_snipers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_snipers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew,helirope</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_sniper_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">inf_barret_item,inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_barret, inf_m2010</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_50cal_s ammo_762x67 inf_hg light_sg ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">snipers_1</Data></Cell>
+    <Cell><Data ss:Type="Number">9</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_car_crew</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_car_crew_01, Fnd_car_crew_02, Fnd_car_crew_03</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_car_crew_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">vehicle_crew</Data></Cell>
+    <Cell><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_vehicle_crew</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_vehicle_crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell ss:Index="27"><Data ss:Type="String">inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5, inf_hg</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg:0.5 ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">inf_hg:0.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_pilots</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_pilot_01,Fnd_pilot_02</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_pilots_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,heli</Data></Cell>
+    <Cell><Data ss:Type="Number">60</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">heli_crew</Data></Cell>
+    <Cell><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\fnd_pilots</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\fnd_pilots</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_beretta9mm</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">2man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_tank_crew</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_tank_crew_01, Fnd_tank_crew_02, Fnd_tank_crew_03, Fnd_tank_crew_04</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_tank_crew_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">350</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_tank_crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell ss:Index="27"><Data ss:Type="String">inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5, inf_hg</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg:0.5 ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">inf_hg:0.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_engineers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_engineer_01, Fnd_engineer_02, Fnd_engineer_03, Fnd_engineer_04</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_engineers_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,minefield</Data></Cell>
+    <Cell><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_engineers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_engineers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">engineer,crew</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">inf_shotguns, inf_hg, inf_sg, inf_mine, inf_at_mine</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_shotgun, inf_hg, inf_sg, inf_mine, inf_at_mine</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg:1.5 ammo_12cal light_sg:2 inf_mine inf_at_mine</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">inf_hg:1.5 light_sg:2 heavy_sg_inf:2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_missile_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_missile_squad_01, Fnd_missile_squad_02, Fnd_missile_squad_03</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_missile_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">800</Data></Cell>
+    <Cell><Data ss:Type="Number">850</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">at_squad</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_at_squad</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_at_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_atgm</Data></Cell>
+    <Cell><Data ss:Type="String">inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_javelin</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_9mm inf_atm</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_3</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_rangers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_ranger_01, Fnd_ranger_02, Fnd_ranger_03, Fnd_ranger_04, Fnd_ranger_05</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_rangers_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">550</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_rangers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_rangers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew,helirope,spotter_1</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_40mmGL</Data></Cell>
+    <Cell><Data ss:Type="String">inf_m4_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m4, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m2010, inf_hand_gl</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg ammo_556 light_sg ammo_762x67 ammo_40mm</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">inf_emp_grenade:2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">5man_2</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_infantry</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Fnd_infantry_01, Fnd_infantry_02, Fnd_infantry_03, Fnd_infantry_04, Fnd_infantry_05, Fnd_infantry_06, Fnd_infantry_07</Data></Cell>
+    <Cell><Data ss:Type="String">founders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_infantry_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1400</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle,medium_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_infantry</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"/>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_rpg_SMAW, inf_spec_machinegun</Data></Cell>
+    <Cell><Data ss:Type="String">inf_m4_item,inf_smaw_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m4, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_smaw, inf_minimi</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x51 ammo_556 inf_hg light_sg inf_smaw_heat inf_smaw_frag_he</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">7man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">#Resistance</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="4" ss:StyleID="s73"/>
+    <Cell ss:Index="13" ss:StyleID="s70"/>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_militia</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Res_militia_01, Res_militia_02, Res_militia_03, Res_militia_04, Res_militia_05, Res_militia_06, Res_militia_07, Res_militia_08</Data></Cell>
+    <Cell><Data ss:Type="String">resistance</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/res_militia_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">militia</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">militia_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\res_militia</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_militia</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:Index="24"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_ar15</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_556</Data></Cell>
+    <Cell ss:Index="32" ss:StyleID="s70"><Data ss:Type="String">8man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_rpg_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Res_rpg_squad_01, Res_rpg_squad_02, Res_rpg_squad_03, Res_rpg_squad_04</Data></Cell>
+    <Cell><Data ss:Type="String">resistance</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/res_rpg_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">light_vehicle,medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\res_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_rpg</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_rpg, inf_spec_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rpg7_item,inf_rpg7_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_ar15</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_rpg7, inf_rpg7</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_556 inf_rpg7heat</Data></Cell>
+    <Cell ss:Index="32" ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_marksmans</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Res_marksman_01, Res_marksman_02</Data></Cell>
+    <Cell><Data ss:Type="String">resistance</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/res_marksman_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">spec_squad_res</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\res_snipers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_snipers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_sniper_rifle</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_beretta9mm</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m2010, inf_m2010</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x67 ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">snipers_1</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_technicians</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Res_technician_01, Res_technician_02, Res_technician_03</Data></Cell>
+    <Cell><Data ss:Type="String">resistance</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/res_tech_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\res_engineers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_engineers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">99</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew,spotter_2</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_ar15, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_556 light_sg:2</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">light_sg:2 heavy_sg_inf:2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_heavy_weapon_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Res_heavy_weapon_squad_01, Res_heavy_weapon_squad_02, Res_heavy_weapon_squad_03</Data></Cell>
+    <Cell><Data ss:Type="String">resistance</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/res_heavy_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\res_hwt</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_hwt</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_mounted_weapon</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_beretta9mm</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_mounted_hmg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_9mm ammo_50cal_m</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_2</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_guerillas</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Res_guerilla_01, Res_guerilla_02, Res_guerilla_03, Res_guerilla_04, Res_guerilla_05</Data></Cell>
+    <Cell><Data ss:Type="String">resistance</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/res_guerillas_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\res_partisans</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_partisans</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew,helirope</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_shotguns, inf_hg, inf_sg, inf_c4</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_shotgun, inf_hg, inf_sg, inf_c4</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg ammo_12cal light_sg inf_c4</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">inf_emp_grenade:2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">5man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">#Quest squads</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">#Quest squads</Data></Cell>
+    <Cell ss:Index="4" ss:StyleID="s73"/>
+    <Cell ss:Index="13" ss:StyleID="s70"/>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Civilian_squad_01</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Civilian_01, Civilian_02, Civilian_03, Civilian_04, Civilian_05</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/civilians_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\civilian</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\civilian</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew,noTraining</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">5man_3</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Civilian</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Civilian_05</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/civilians_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\civilian</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\civilian</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">noTraining</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">1man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Sintu_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Sintu_engineer_character</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/sintu.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">commando</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_snipers_hero</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_snipers_hero</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero6</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s81"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">1man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">9</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Vlad_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Vlad_engineer_character</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/flinch_squad_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_engineers_hero</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_engineers_hero</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero10</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">engineer,crew,hacker</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">1man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_tank_crew_vaskes_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_tank_crew_fem_01, Fnd_tank_crew_fem_02, Fnd_tank_crew_fem_03, Fnd_tank_crew_fem_04</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/calderon.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_tank_crew_hero</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_tank_crew_hero</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero3</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell ss:Index="27"><Data ss:Type="String">inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5, inf_hg</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg:0.5 ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">inf_hg:0.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_tank_crew_01, Fnd_tank_crew_02, Fnd_tank_crew_03, Fnd_tank_crew_04</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/big_bob.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_tank_crew_hero</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_tank_crew_hero</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero4</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell ss:Index="27"><Data ss:Type="String">inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5, inf_hg</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg:0.5 ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">inf_hg:0.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_preacher_heavy_weapon_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Res_heavy_weapon_squad_01, Res_heavy_weapon_squad_02, Res_heavy_weapon_squad_03</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/res_heavy_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell><Data ss:Type="Number">160</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\res_hwt</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_hwt</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero5</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_mounted_weapon</Data></Cell>
+    <Cell><Data ss:Type="String">mounted_plasma_recoilless_gun_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_beretta9mm</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">inf_mounted_plasma_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">ammo_9mm inf_spg_plasma</Data></Cell>
+    <Cell ss:StyleID="s83"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_rangers_captain_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_ranger_01, Fnd_ranger_02, Fnd_ranger_03, Fnd_ranger_04, Fnd_ranger_05</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/species/voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_captain</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">hero14</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"/>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_NGSW-R, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_40mmGL</Data></Cell>
+    <Cell><Data ss:Type="String">inf_barret_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_NGSW-R, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_barret, inf_hand_gl</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_50cal_s inf_hg ammo_68x51 light_sg ammo_40mm</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">5man_2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_doc_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_doc_character</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/doc.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_doc</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">hero2</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"/>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">1man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="14.25">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_command_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_command_character_01, Fnd_command_character_02, Fnd_command_character_03</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_command_squad.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_command</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew,hacker</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_charest_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_charest_character</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/species/voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">100</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_command</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">hero8</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"/>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">1man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Fnd_blair_character</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_blair_character</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/species/voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank,heli</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">1500</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">rev</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">robot</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\fnd_lucie</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">hero9</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s84"><Data ss:Type="String">finishTarget,nosit,nolie,nopickupgun,helijump,noCrewCargoDamage,empVulnerable,splashFlightDisabled,rusher</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_atgm</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">inf_plasma_rifle_item</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">ALL:1.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">1man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15.75">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Player_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_ranger_01, Fnd_sniper_02, Fnd_ranger_03, Fnd_infantry_04, Fnd_infantry_05</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/church_squad_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_lieutenant</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">hero1</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_machinegun</Data></Cell>
+    <Cell><Data ss:Type="String">inf_lwmmg_item,inf_NGSW-R_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_NGSW-R, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m2010, inf_LWMMG</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x67 inf_hg ammo_68x51 light_sg ammo_86x64</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">5man_2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="14.25">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Sarge_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Fnd_engineer_01, Fnd_infantry_02, Fnd_infantry_03, Fnd_engineer_04</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/mason_squad_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_engineers_hero</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_engineers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero11</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">engineer,crew,additionalAmmunitionTypes</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">inf_shotguns, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_rpg_SMAW, inf_spec_rpg_SMAW</Data></Cell>
+    <Cell><Data ss:Type="String">inf_smaw_item,inf_smaw_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_shotgun, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_smaw, inf_smaw</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg ammo_12cal light_sg inf_smaw_heat:2 inf_smaw_frag_he:2</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_preacher_spg_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Cart_heavy_weapon_squad_01, Cart_heavy_weapon_squad_02, Cart_heavy_weapon_preacher_character</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/species/voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">light_vehicle,medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_hwt</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\res_hwt</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero12</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AK</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_mounted_weapon</Data></Cell>
+    <Cell><Data ss:Type="String">mounted_plasma_recoilless_gun_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">inf_mounted_plasma_recoilless_gun</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="String">ammo_9mm inf_spg_plasma</Data></Cell>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_2</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_battle_sisters</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Cart_templar_female_01, Cart_templar_female_02, Cart_templar_female_03, Cart_templar_female_04</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/species/voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">light_vehicle,medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">at_squad</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_javelin</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_at_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero13</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_atgm, inf_spec_sniper_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">inf_plasma_rifle_item, inf_laser_sniper_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_plasma_rifle, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_javelin, inf_laser_sniper</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_atm inf_hg light_sg ammo_plasma_rifle ammo_laser_sniper</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cathy_agent_character</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Cathy_agent_character</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/lucia_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,heli</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="String">heli_crew</Data></Cell>
+    <Cell><Data ss:Type="String">crew</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\fnd_lucie</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="20" ss:StyleID="s70"><Data ss:Type="String">hero7</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_emp</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_emp</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_emp_grenade</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">1man_1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Usa_infantry</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Usa_infantry_01,Usa_infantry_02,Usa_infantry_03,Usa_infantry_04,Usa_infantry_05</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/usa_infantry_voices.xml</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1400</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle,medium_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\us_infantry</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"/>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_rpg_SMAW, inf_spec_machinegun</Data></Cell>
+    <Cell><Data ss:Type="String">inf_m4_item,inf_smaw_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m4, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_smaw, inf_minimi</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x51 ammo_556 inf_hg light_sg inf_smaw_heat inf_smaw_frag_he</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">5man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Usa_police</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Usa_police_01,Usa_police_02,Usa_police_03</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/steevens_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">500</Data></Cell>
+    <Cell><Data ss:Type="Number">450</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1400</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle,medium_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\us_police</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">hero8</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">noCrewCargoDamage</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_m4, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_smaw, inf_minimi</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x51 ammo_556 inf_hg light_sg inf_smaw_heat inf_smaw_frag_he</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Usa_engineers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Usa_engineer_01, Usa_engineer_02, Usa_engineer_03, Usa_engineer_04</Data></Cell>
+    <Cell><Data ss:Type="String">Quest squads</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/fnd_engineers_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,minefield</Data></Cell>
+    <Cell><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\fnd_engineers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19"><Data ss:Type="String">infantry_icons_big\fnd_engineers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">engineer,crew</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">inf_shotguns, inf_hg, inf_sg, inf_mine, inf_at_mine</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_shotgun, inf_hg, inf_sg, inf_mine, inf_at_mine</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg:1.5 ammo_12cal light_sg:2 inf_mine inf_at_mine</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">inf_hg:1.5 light_sg:2 heavy_sg_inf:2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">#Marauders</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="4" ss:StyleID="s73"/>
+    <Cell ss:Index="13" ss:StyleID="s70"/>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mar_goons</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mar_goon_01, Mar_goon_02, Mar_goon_03, Mar_goon_04, Mar_goon_05, Mar_goon_06, Mar_goon_07</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">Marauders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/marauders_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">700</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_rifle</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:Index="24"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_machinegun</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_ar15</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_minimi</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_556 ammo_762x51</Data></Cell>
+    <Cell ss:Index="32" ss:StyleID="s78"><Data ss:Type="String">7man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mar_snipers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Mar_sniper_01, Mar_sniper_02</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">Marauders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/marauders_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_snipers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_snipers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_shotguns</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_sniper_rifle</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_shotgun</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m2010, inf_m2010</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x67 ammo_12cal</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">snipers_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mar_hmg_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Mar_hmg_squad_01, Mar_hmg_squad_02, Mar_hmg_squad_03</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">Marauders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/marauders_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">300</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_hwt</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_hwt</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="24"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_mounted_weapon</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_shotgun</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_mounted_hmg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_12cal ammo_50cal_m</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">3man_2</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mar_rpg_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Mar_rpg_squad_01, Mar_rpg_squad_02</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">Marauders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/marauders_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">light_vehicle,medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_rpg</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew,additionalAmmunitionTypes</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_rpg, inf_spec_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rpg7_item,inf_rpg7_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_ar15</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_rpg7, inf_rpg7</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_556 inf_rpg7heat:0.5 inf_rpg7he:0.5</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rpg7heat:0.5 inf_rpg7he:0.5</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">2man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mar_looters</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Mar_looter_01, Mar_looter_02, Mar_looter_03, Mar_looter_04</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">Marauders</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/marauders_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_shotgun</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\shotgun</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_shotguns, inf_hg</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_shotgun, inf_hg</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg ammo_12cal</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell><Data ss:Type="String">#Cartel</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:Index="6"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:Index="12" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:Index="20" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_militia</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cart_militia_01, Cart_militia_02, Cart_militia_03, Cart_militia_04, Cart_militia_05, Cart_militia_06, Cart_militia_07, Cart_militia_08</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/cartel_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">800</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">militia_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_rifle</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:Index="24"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_ar15</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_556</Data></Cell>
+    <Cell ss:Index="32" ss:StyleID="s78"><Data ss:Type="String">8man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_bandidos</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Cart_bandido_01, Cart_bandido_02, Cart_bandido_03, Cart_bandido_04, Cart_bandido_05</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/cartel_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_machinegun</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_machinegun</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AK, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_machinegun</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_ak47, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_minimi</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg light_sg ammo_762x51 ammo_762x39</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">5man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_rpg_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Cart_rpg_squad_01, Cart_rpg_squad_02</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/cartel_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">light_vehicle,medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_rpg</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew,additionalAmmunitionTypes</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AK</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_rpg, inf_spec_rpg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rpg7_item,inf_rpg7_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_ak47</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_rpg7, inf_rpg7</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x39 inf_rpg7heat:0.5 inf_rpg7he:0.5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">inf_rpg7heat:0.5 inf_rpg7he:0.5</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">2man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_snipers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Cart_sniper_01, Cart_sniper_02</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/cartel_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">200</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_snipers</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_snipers</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_pistols, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_sniper_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">inf_barret_item,inf_hkmp5_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_barret, inf_m2010</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_50cal_s ammo_762x67 inf_hg light_sg ammo_9mm</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">snipers_1</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_heavy_weapon_squad</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Cart_heavy_weapon_squad_01, Cart_heavy_weapon_squad_02, Cart_heavy_weapon_squad_03</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/cartel_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_hwt</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_hwt</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="24"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AK</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_mounted_weapon</Data></Cell>
+    <Cell ss:Index="28" ss:StyleID="s67"><Data ss:Type="String">inf_hkmp5</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_mounted_hmg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_9mm ammo_50cal_m</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">3man_2</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Cart_templars</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Cart_templar_01, Cart_templar_02, Cart_templar_03, Cart_templar_04</Data></Cell>
+    <Cell><Data ss:Type="String">Cartel</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/cartel_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">600</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">light_vehicle,medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">at_squad</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_javelin</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_javelin</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AK, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_atgm, inf_spec_sniper_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">inf_barret_item,inf_NGSW-R_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_ak47, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_javelin, inf_barret</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_762x39 inf_atm ammo_50cal_s inf_hg light_sg </Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">4man_2</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell><Data ss:Type="String">#Integrators</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell ss:Index="4" ss:StyleID="s73"/>
+    <Cell ss:Index="8" ss:StyleID="s79"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:Index="12" ss:StyleID="s78"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:Index="20" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Int_harvesters</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Int_harvester_01, Int_harvester_02, Int_harvester_03, Int_harvester_04, Int_harvester_05, Int_harvester_06, Int_harvester_07</Data></Cell>
+    <Cell><Data ss:Type="String">Integrators</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/integrators_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">1400</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_infantry</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_plasma_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_plasma_rifle</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">additionalAmmunitionTypes</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_rpg_SMAW, inf_spec_machinegun</Data></Cell>
+    <Cell><Data ss:Type="String">inf_plasma_rifle_item, inf_plasma_mg_item,inf_smaw_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_plasma_rifle, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_smaw, inf_plasma_mg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_plasma_rifle ammo_plasma_mg inf_hg light_sg inf_smaw_heat inf_smaw_frag_he</Data></Cell>
+    <Cell ss:StyleID="s74"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">7man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Int_pioneers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Int_pioneer_01, Int_pioneer_02, Int_pioneer_03, Int_pioneer_04</Data></Cell>
+    <Cell><Data ss:Type="String">Integrators</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/integrators_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle,minefield</Data></Cell>
+    <Cell><Data ss:Type="String">tank_crew</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_plasma_shotgun</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_plasma_shotgun</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">engineer,crew</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">inf_shotguns, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:Index="27"><Data ss:Type="String">inf_plasma_shotgun_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_plasma_shotgun, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg heavy_sg_inf ammo_shotgun_plasma</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">4man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Int_erasers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Int_eraser_01, Int_eraser_02, Int_eraser_03</Data></Cell>
+    <Cell><Data ss:Type="String">Integrators</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/integrators_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle,medium_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_laser_rifle</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_laser_rifle</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">crew</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_sniper_rifle, inf_spec_machinegun</Data></Cell>
+    <Cell><Data ss:Type="String">inf_plasma_rifle_item, inf_plasma_mg_item, inf_barret_item, inf_laser_sniper_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_plasma_rifle, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_plasma_mg, inf_laser_sniper, inf_laser_sniper</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_plasma_rifle ammo_laser_sniper ammo_plasma_mg inf_hg light_sg</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">3man_4a</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Int_smashers</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Int_smasher_01, Int_smasher_02</Data></Cell>
+    <Cell><Data ss:Type="String">Integrators</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/integrators_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">none</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">400</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="String">light_vehicle,medium_vehicle,heavy_vehicle,tank</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="String">spec_squad</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_plasma_hmg</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_plasma_hmg</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="23" ss:StyleID="s81"/>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_mounted_weapon</Data></Cell>
+    <Cell><Data ss:Type="String">inf_plasma_rifle_item, mounted_plasma_hmg_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_plasma_rifle, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_mounted_mg_plasma_hc</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ammo_plasma_rifle ammo_plasma_mg_hc inf_hg light_sg</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">2man_2</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:Index="2" ss:StyleID="s72"/>
+    <Cell ss:StyleID="Default"/>
+    <Cell ss:StyleID="s73"/>
+    <Cell ss:Index="12" ss:StyleID="s74"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:Index="20" ss:StyleID="s70"/>
+    <Cell ss:StyleID="s75"/>
+    <Cell ss:Index="28" ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:Index="32" ss:StyleID="s70"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mercenaries</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mercenary_01, Mercenary_02, Mercenary_03, Mercenary_04, Mercenary_05</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">international</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">scripts/voices/mercenaries_voices.txt</Data></Cell>
+    <Cell><Data ss:Type="String">vehicle</Data></Cell>
+    <Cell><Data ss:Type="Number">800</Data></Cell>
+    <Cell><Data ss:Type="Number">0</Data></Cell>
+    <Cell><Data ss:Type="Number">1500</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">1000000</Data></Cell>
+    <Cell><Data ss:Type="String">infantry,light_vehicle,medium_vehicle</Data></Cell>
+    <Cell><Data ss:Type="String">commando</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">us_commando</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">human</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">infantry_icons_small\gnrc_mercenaries</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_enemy</Data></Cell>
+    <Cell ss:StyleID="Default"><Data ss:Type="String">infantry_icons_small\infantry_ally</Data></Cell>
+    <Cell><Data ss:Type="String">infantry_icons_small\infantry_neutral</Data></Cell>
+    <Cell ss:Index="19" ss:StyleID="s70"><Data ss:Type="String">infantry_icons_big\gnrc_mercenaries</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">usa</Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s81"><Data ss:Type="String">helirope,additionalAmmunitionTypes,noTraining,crew</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">inf_rifles_AR15, inf_hg, inf_sg</Data></Cell>
+    <Cell><Data ss:Type="String">inf_spec_sniper_rifle, inf_spec_40mmGL, inf_spec_rpg_SMAW, inf_spec_machinegun</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">inf_NGSW-R_item,inf_barret_item,inf_smaw_item</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m4, inf_hg, inf_sg</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_m2010, inf_hand_gl, inf_smaw, inf_minimi</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">inf_hg light_sg ammo_556 ammo_762x67 ammo_40mm ammo_762x51 inf_smaw_heat inf_smaw_frag_he</Data></Cell>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">5man_1</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+   </Row>
+   <Row ss:Index="77" ss:AutoFitHeight="0">
+    <Cell ss:Index="22" ss:StyleID="s85"/>
+   </Row>
+   <Row ss:Index="87" ss:AutoFitHeight="0">
+    <Cell ss:Index="22" ss:StyleID="s85"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Data="&amp;Я"/>
+    <Footer x:Data="Page &amp;С"/>
+    <PageMargins x:Bottom="0.984251969" x:Left="0.78740157499999996"
+     x:Right="0.78740157499999996" x:Top="0.984251969"/>
+   </PageSetup>
+   <Unsynced/>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>300</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+    <Gridlines/>
+   </Print>
+   <Selected/>
+   <FreezePanes/>
+   <FrozenNoSplit/>
+   <SplitHorizontal>1</SplitHorizontal>
+   <TopRowBottomPane>1</TopRowBottomPane>
+   <SplitVertical>1</SplitVertical>
+   <LeftColumnRightPane>2</LeftColumnRightPane>
+   <ActivePane>0</ActivePane>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+    </Pane>
+    <Pane>
+     <Number>1</Number>
+     <ActiveCol>1</ActiveCol>
+    </Pane>
+    <Pane>
+     <Number>2</Number>
+    </Pane>
+    <Pane>
+     <Number>0</Number>
+     <ActiveRow>8</ActiveRow>
+     <ActiveCol>6</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
