@@ -2334,8 +2334,8 @@
     <Cell ss:StyleID="s81"><Data ss:Type="Number">0</Data></Cell>
     <Cell ss:StyleID="s79"/>
     <Cell ss:StyleID="s79"/>
-    <Cell ss:StyleID="s108"><Data ss:Type="String">madrobot_plasma,madrobot_rotary_cannon_front,madrobot_rotary_cannon_rear,madrobot_atgm,madrobot_stinger,madrobor_heavy_rockets_1,madrobor_heavy_rockets_2,madrobor_ffar,madrobot_smoke_launchers</Data></Cell>
-    <Cell ss:StyleID="s130"><Data ss:Type="String">ammo_gun_plasma_madrobot:800,shell_20api:5000,shell_20hei:5000,missile_tow:12,missile_stinger:12,missile_er_short:12,missile_hydra70_madrobot:200,heavy_sg:12</Data></Cell>
+    <Cell ss:StyleID="s108"><Data ss:Type="String">madrobot_plasma,madrobot_rotary_cannon_front,madrobot_rotary_cannon_rear,madrobot_atgm,madrobot_stinger,madrobor_heavy_rockets_1,madrobor_heavy_rockets_2,madrobor_ffar,madrobot_smoke_launchers</Data></Cell
+    <Cell ss:StyleID="s130"><Data ss:Type="String">ammo_gun_plasma_madrobot:800,shell_20api:5000,shell_20hei:5000,missile_tow_madrobot:12,missile_stinger_madrobot:12,missile_er_short:12,missile_hydra70_madrobot:200,heavy_sg:12</Data></Cell>
     <Cell ss:StyleID="s85"><Data ss:Type="String">lgn_madrobot_legs,lgn_madrobot_turret,lgn_madrobot_gun,lgn_madrobot_head</Data></Cell>
     <Cell ss:StyleID="s84"><Data ss:Type="String">military</Data></Cell>
     <Cell ss:StyleID="s79"><Data ss:Type="String">legs</Data></Cell>
