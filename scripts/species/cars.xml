@@ -3800,7 +3800,7 @@
     <Cell><Data ss:Type="Number">50</Data></Cell>
     <Cell ss:StyleID="s83"><Data ss:Type="Number">50</Data></Cell>
     <Cell ss:StyleID="s80"><Data ss:Type="Number">1500</Data></Cell>
-    <Cell ss:StyleID="s65"/>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">heavy_cannon_slot</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="String">panhard_gun,panhard_mg_coaxial,panhard_smoke_launcher_1,panhard_smoke_launcher_2</Data></Cell>
     <Cell ss:StyleID="s88"><Data ss:Type="String">shell_90ap:15, shell_90frag_he:15, ammo_762x51:2200,heavy_sg:16</Data></Cell>
     <Cell ss:StyleID="s76"><Data ss:Type="String">panhard_tracks,panhard_engine,panhard_base,panhard_turret,panhard_gun</Data></Cell>
