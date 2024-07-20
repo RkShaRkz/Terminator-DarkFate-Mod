@@ -3743,6 +3743,60 @@
     <Cell ss:Index="11"><Data ss:Type="Boolean">1</Data></Cell>
    </Row>
    <Row>
+    <Cell ss:StyleID="s89"><Data ss:Type="String">panhard_cannon</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">gun_m256</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">panhard_maingun_hor,panhard_maingun_ver</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">spCannon</Data></Cell>
+    <Cell ss:Index="7" ss:StyleID="s92"><Data ss:Type="String">models/vehicles/fnd_abrams_turret_cannon.model</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">tower_mount_point</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="Boolean">1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s89"><Data ss:Type="String">panhard_cannon_old_camo</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">gun_m256</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">panhard_maingun_hor,panhard_maingun_ver</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">spCannon</Data></Cell>
+    <Cell ss:Index="7" ss:StyleID="s92"><Data ss:Type="String">models/vehicles/fnd_abrams_turret_cannon_desert.model</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">tower_mount_point</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="Boolean">1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s89"><Data ss:Type="String">panhard_plasma</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">gun_plasma</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">panhard_maingun_hor,panhard_maingun_ver</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">spCannon</Data></Cell>
+    <Cell ss:Index="7" ss:StyleID="s92"><Data ss:Type="String">models/vehicles/fnd_abrams_turret_plasma.model</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">tower_mount_point</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="Boolean">1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s89"><Data ss:Type="String">panhard_twinplasma</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">cg_twinplasma</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">panhard_maingun_hor,panhard_maingun_ver</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">spCannon01,spCannon02</Data></Cell>
+    <Cell ss:Index="7" ss:StyleID="s92"><Data ss:Type="String">models/vehicles/fnd_abrams_turret_twinplasma.model</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">tower_mount_point</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="Boolean">1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s89"><Data ss:Type="String">abrams_rotary_cannon</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">cg_gau8a</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">panhard_maingun_hor,panhard_maingun_ver</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">spCannon</Data></Cell>
+    <Cell ss:Index="7" ss:StyleID="s92"><Data ss:Type="String">models/vehicles/fnd_abrams_turret_vulkan.model</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">tower_mount_point</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="Boolean">1</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s89"><Data ss:Type="String">panhard_railcannon</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">gun_railcannon</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">panhard_maingun_hor,panhard_maingun_ver</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">spCannon</Data></Cell>
+    <Cell ss:Index="7" ss:StyleID="s92"><Data ss:Type="String">models/vehicles/fnd_abrams_turret_railcannon.model</Data></Cell>
+    <Cell ss:StyleID="s92"><Data ss:Type="String">tower_mount_point</Data></Cell>
+    <Cell ss:Index="11"><Data ss:Type="Boolean">1</Data></Cell>
+   </Row>
+   <Row>
     <Cell ss:StyleID="s89"><Data ss:Type="String">panhard_mg_coaxial</Data></Cell>
     <Cell ss:StyleID="s72"><Data ss:Type="String">mg_m240</Data></Cell>
     <Cell ss:StyleID="s89"><Data ss:Type="String">panhard_maingun_hor,panhard_gun_coaxial_ver</Data></Cell>
