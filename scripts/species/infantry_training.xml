@@ -564,7 +564,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">foragers_ability</Data></Cell>
-    <Cell><Data ss:Type="String">Fnd_snipers,Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Fnd_engineers,Fnd_missile_squad,Fnd_rangers,Fnd_infantry,Int_erasers,Int_harvesters,Int_pioneers,Cart_snipers,Cart_templars,Cart_bandidos,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Vlad_character</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_snipers,Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Fnd_engineers,Fnd_missile_squad,Fnd_rangers,Fnd_infantry,Int_erasers,Int_harvesters,Cart_snipers,Cart_templars,Cart_bandidos,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Vlad_character</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Common_foragers</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">ui/pictures/inventory/trng_survivor.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
