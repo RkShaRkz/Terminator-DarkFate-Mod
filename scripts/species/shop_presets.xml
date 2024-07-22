@@ -210,31 +210,31 @@
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">tortuga_1</Data></Cell>
     <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Res_heavy_weapon_squad, Res_technicians:2,Res_guerillas, Res_marksmans:2,Mercenaries:2, Cart_templars:2, Cart_bandidos:2</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard,Fnd_hamvee@Hamvee_recoilless_cartel_armor,Fnd_hamvee@Hamvee_gl_mk19_cartel_armor,truck_transport@truck_transport_cartel_armorб,Res_passenger_trailer,Res_supply_station_trailer</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade, Fnd_bradley, Fnd_abrams, fnd_m109:2</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard,Fnd_hamvee@Hamvee_recoilless_cartel_armor,Fnd_hamvee@Hamvee_gl_mk19_cartel_armor,truck_transport@truck_transport_cartel_armorб,Res_passenger_trailer,Res_supply_station_trailer,, Res_heavy_platform, Res_heavy_plt_cannon&amp;atgm, Res_heavy_plt_howitzer&amp;recoilless:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">junk_armor_item:5,mounted_gl_mk19_item,mounted_minigun_item,mount_slot_item:2, inf_m4_item:3,inf_NGSW-R_item,inf_barret_item,inf_lwmmg_item,inf_hkmp5_item,hamvee_cartel_armor_item,truck_engine_upgrade_item:2,m113_engine_upgrade_item,inf_rpg7_item:2;inf_smaw_item,truck_engine_upgrade_item:2,pass_trailer_steel_armor_item,dozer_engine_upgrade_item,pass_trailer_cannon_slot_item,light_platform_howitzer_item:3,light_platform_howitzer_slot_item:3</Data></Cell>
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">tortuga_2</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2, Mercenaries:2, Res_technicians:4, Fnd_car_crew:5, Cart_battle_sisters</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard,Fnd_hamvee@Hamvee_recoilless_cartel_armor,Fnd_hamvee@Hamvee_gl_mk19_cartel_armor,truck_transport@truck_transport_cartel_armor,Res_light_platform, Res_heavy_platform,Res_van,Res_guntruck:2,Res_passenger_trailer, Res_fuel_station_trailer</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2, Mercenaries:2, Res_technicians:4, Fnd_car_crew:5, Cart_battle_sisters, Cart_militia:2, Cart_bandidos, Cart_rpg_squad:2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade, Fnd_abrams:2, fnd_m109:2</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard,Fnd_hamvee@Hamvee_recoilless_cartel_armor,Fnd_hamvee@Hamvee_gl_mk19_cartel_armor,truck_transport@truck_transport_cartel_armor,Res_light_platform, Res_heavy_platform,Res_van,Res_guntruck:2,Res_passenger_trailer, Res_fuel_station_trailer, Res_heavy_plt_howitzer&amp;recoilless, Res_heavy_plt_cage_steel_howitzer</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois</Data></Cell>
     <Cell ss:StyleID="s73"><Data ss:Type="String">mounted_gl_mk19_item,mounted_minigun_item,mount_slot_item:2, inf_m4_item:3,inf_NGSW-R_item,inf_barret_item,inf_hkmp5_item,hamvee_cartel_armor_item,truck_engine_upgrade_item:2,m113_engine_upgrade_item,junk_armor_item:5,light_rotary_cannon_item,heavy_platform_steel_armor_item,res_van_engine_upgrade_item,inf_rpg7_item:2,inf_smaw_item,heavy_platform_howitzer_item:3,heavy_platform_howitzer_slot_item:3,pass_trailer_steel_armor_item,dozer_engine_upgrade_item,pass_trailer_cannon_slot_item:2</Data></Cell>
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">tortuga_3</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2, Mercenaries:2, Cart_militia:3, Cart_bandidos:2, Cart_snipers:2, Cart_heavy_weapon_squad:2, Res_technicians:4, Fnd_car_crew:5</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2, Mercenaries:2, Cart_militia:3, Cart_bandidos:2, Cart_snipers:2, Cart_heavy_weapon_squad:2, Res_technicians:4, Fnd_car_crew:5, Cart_rpg_squad:2, Cart_templars:2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade, Fnd_bradley, fnd_m109, Fnd_stryker</Data></Cell>
     <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard:2,Fnd_hamvee@Hamvee_hmg_cartel_armor:3,truck_transport@truck_transport_cartel_armor:2,Res_light_platform:2, Res_heavy_platform,Res_van:3,Res_guntruck:4, Res_truck_tractor:2, Res_fuel_station_trailer,Res_supply_station_trailer,Res_passenger_trailer</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois, Fnd_blackhawk</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">mounted_gl_mk19_item,mounted_minigun_item,mount_slot_item:3, inf_m4_item:3,inf_,inf_NGSW-R_item,inf_barret_item,inf_hkmp5_item,truck_engine_upgrade_item:5,junk_armor_item:5,light_rotary_cannon_item:3,heavy_platform_steel_armor_item,res_van_engine_upgrade_item,res_truck_engine_upgrade_item,light_platform_howitzer_item,light_platform_howitzer_item:5,heavy_platform_howitzer_item:5,res_truck_steel_armor_item,res_guntruck_steel_armor_item:2,res_van_steel_armor_item,pass_trailer_steel_armor_item,light_platform_howitzer_slot_item:5,heavy_platform_howitzer_slot_item:5,mounted_recoilless_gun_item:2,mounted_minigun_item:2,mounted_gl_mk19_item:2,hamvee_engine_upgrade_item:3,pass_trailer_cannon_slot_item:2,dozer_steel_armor_item:4</Data></Cell>
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">vega_2_r</Data></Cell>
     <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Res_heavy_weapon_squad, Res_technicians:2, Fnd_car_crew:3, Res_guerillas</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer:1</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer:1, Fnd_stryker, Fnd_m113, Fnd_m109</Data></Cell>
     <Cell ss:StyleID="s65"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Res_light_platform, Res_truck_tractor,Res_passenger_trailer,Res_heavy_platform</Data></Cell>
     <Cell ss:StyleID="s66"/>
     <Cell ss:StyleID="s66"><Data ss:Type="String">mount_slot_item, inf_m4_item,light_platform_howitzer_slot_item,light_platform_howitzer_item,junk_armor_item:2,pass_trailer_steel_armor_item</Data></Cell>
@@ -242,7 +242,7 @@
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">vega_2_m</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Fnd_infantry, Fnd_engineers, Fnd_car_crew</Data></Cell>
-    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_abrams</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Res_light_platform, Fnd_hamvee@Hamvee_gl_mk19_steel_armor,Fnd_hamvee,Fnd_stryker,Fnd_m113</Data></Cell>
     <Cell ss:StyleID="s66"/>
     <Cell ss:StyleID="s66"><Data ss:Type="String">mount_slot_item:2, inf_m4_item,light_platform_howitzer_slot_item, light_platform_howitzer_item,inf_barret_item, inf_NGSW-R_item, inf_LWMMG_item, res_guntruck_steel_armor_item, mounted_minigun_item,pass_trailer_steel_armor_item</Data></Cell>
@@ -252,7 +252,7 @@
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_militia:3, Res_rpg_squad:2, Res_heavy_weapon_squad:2, Res_technicians:2, Res_guerillas, Res_marksmans</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_gl_mk19, Res_guntruck@Res_guntruck_junk_minigun,Res_passenger_trailer@Res_pass_trailer_recoilless_gun,Res_truck_tractor, Res_heavy_platform,Res_light_platform:2,Res_van:2</Data></Cell>
-    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois</Data></Cell>
     <Cell><Data ss:Type="String">mount_slot_item:2, inf_m4_item,light_platform_howitzer_slot_item, light_platform_howitzer_item,res_guntruck_steel_armor_item, mounted_minigun_item,heavy_rotary_cannon_item,light_rotary_cannon_item,inf_lwmmg_item,mounted_gl_mk19_item,res_van_steel_armor_item, junk_armor_item,inf_hkmp5_item:2,pass_trailer_cannon_slot_item,inf_fmg172_item,pass_trailer_cage_steel_armor_item,heavy_platform_cage_steel_armor_item</Data></Cell>
    </Row>
    <Row ss:AutoFitHeight="0">
