@@ -227,7 +227,7 @@
     <Cell ss:StyleID="s64"><Data ss:Type="String">tortuga_3</Data></Cell>
     <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2, Mercenaries:2, Cart_militia:3, Cart_bandidos:2, Cart_snipers:2, Cart_heavy_weapon_squad:2, Res_technicians:4, Fnd_car_crew:5, Cart_rpg_squad:2, Cart_templars:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade, Fnd_bradley, fnd_m109, Fnd_stryker</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard:2,Fnd_hamvee@Hamvee_hmg_cartel_armor:3,truck_transport@truck_transport_cartel_armor:2,Res_light_platform:2, Res_heavy_platform,Res_van:3,Res_guntruck:4, Res_truck_tractor:2, Res_fuel_station_trailer,Res_supply_station_trailer,Res_passenger_trailer</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard:2,Fnd_hamvee@Hamvee_hmg_cartel_armor:3,truck_transport@truck_transport_cartel_armor:2,Res_light_platform:2, Res_light_platform@Res_light_plt_junk_howitzer:2, Res_heavy_platform,Res_van:3,Res_guntruck:4, Res_truck_tractor:2, Res_fuel_station_trailer,Res_supply_station_trailer,Res_passenger_trailer</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois, Fnd_blackhawk</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">mounted_gl_mk19_item,mounted_minigun_item,mount_slot_item:3, inf_m4_item:3,inf_,inf_NGSW-R_item,inf_barret_item,inf_hkmp5_item,truck_engine_upgrade_item:5,junk_armor_item:5,light_rotary_cannon_item:3,heavy_platform_steel_armor_item,res_van_engine_upgrade_item,res_truck_engine_upgrade_item,light_platform_howitzer_item,light_platform_howitzer_item:5,heavy_platform_howitzer_item:5,res_truck_steel_armor_item,res_guntruck_steel_armor_item:2,res_van_steel_armor_item,pass_trailer_steel_armor_item,light_platform_howitzer_slot_item:5,heavy_platform_howitzer_slot_item:5,mounted_recoilless_gun_item:2,mounted_minigun_item:2,mounted_gl_mk19_item:2,hamvee_engine_upgrade_item:3,pass_trailer_cannon_slot_item:2,dozer_steel_armor_item:4</Data></Cell>
    </Row>
@@ -259,7 +259,7 @@
     <Cell ss:StyleID="s64"><Data ss:Type="String">integrators_main_1</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Int_pioneers</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_m113,Res_dozer, Int_guntruck</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_guntruck@Res_guntruck_junk_plasma_hmg,Res_light_platform@Res_light_plt_plasma,Res_guntruck@Res_guntruck_steel_recoilless, Fnd_hamvee@Hamvee_gl_mk19, Res_truck_tractor@Res_truck_tractor_hmg,Res_passenger_trailer, Res_heavy_platform@Res_heavy_plt_twinplasma</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_guntruck@Res_guntruck_junk_plasma_hmg,Res_light_platform@Res_light_plt_plasma,Res_light_platform@Res_light_plt_junk_howitzer:2, Res_guntruck@Res_guntruck_steel_recoilless, Fnd_hamvee@Hamvee_gl_mk19, Res_truck_tractor@Res_truck_tractor_hmg,Res_passenger_trailer, Res_heavy_platform@Res_heavy_plt_twinplasma</Data></Cell>
     <Cell ss:StyleID="s66"/>
     <Cell ss:StyleID="s66"><Data ss:Type="String">fnd_stryker_carbon_armor_item,m113_carbon_armor_item,mounted_minigun_item,inf_plasma_rifle_item,inf_plasma_shotgun_item,inf_plasma_mg_item,heavy_plasma_cannon_item,light_plasma_cannon_item,mounted_plasma_hmg_item,mounted_plasma_recoilless_gun_item,inf_plasma_rifle_item,inf_barret_item,mount_slot_item,light_platform_howitzer_slot_item,light_platform_howitzer_item,mounted_atgm_launcher_item,mounted_plasma_recoilless_gun_item,res_van_steel_armor_item,tow_slot_item,inf_smaw_item:2,truck_engine_upgrade_item,res_truck_cage_steel_armor_item</Data></Cell>
    </Row>
@@ -283,7 +283,7 @@
     <Cell ss:StyleID="s64"><Data ss:Type="String">integrators_main_3</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Lgn_repair_drones:2,Int_erasers:2, Int_smashers:2, Int_harvesters:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_m113@m113_hmg_carbon,Res_dozer@dozer_cage_steel_armor, Lgn_tank, Int_tank:2</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_light_platform@Res_light_plt_plasma, Res_heavy_platform@Res_heavy_plt_cage_steel_cannon&amp;hmg,Fnd_stryker@Stryker_ceramic_hmg,Lgn_platform:2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_light_platform@Res_light_plt_plasma, Res_light_platform@Res_light_plt_junk_howitzer:2,Res_heavy_platform@Res_heavy_plt_cage_steel_cannon&amp;hmg,Fnd_stryker@Stryker_ceramic_hmg,Lgn_platform:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois:2</Data></Cell>
     <Cell ss:StyleID="s66"><ss:Data ss:Type="String"
       xmlns="http://www.w3.org/TR/REC-html40">fnd_abrams_carbon_armor_item:2,fnd_bradley_blocks_armor_item,m113_ceramic_armor_item,fnd_stryker_carbon_armor_item,m113_carbon_armor_item,mounted_minigun_item,light_plasma_cannon_item,mount_slot_item:3,inf_plasma_rifle_item:3,inf_plasma_shotgun_item:2,inf_plasma_mg_item,tow_slot_item:2,bradley_engine_upgrade_item,m113_engine_upgrade_item,heavy_twinplasma_cannon_item,res_truck_cage_steel_armor_item,pass_trailer_cage_steel_armor_item,m113_carbon_armor_item,heavy_platform_cage_steel_armor_item,dozer_engine_upgrade_item,dozer_cage_steel_armor_item,,light_platform_howitzer_slot_item,light_platform_howitzer_item,mounted_atgm_launcher_item,mounted_plasma_recoilless_gun_item,fnd_bradley_carbon_armor_item,res_van_steel_armor_item,fnd_stryker_carbon_armor_item,inf_fmg172_item:4,inf_smaw_item:2,abrams_engine_upgrade_item,bradley_engine_upgrade_item,m109_engine_upgrade_item,hemtt_engine_upgrade_item,fnd_abrams_ceramic_armor_item,fnd_bradley_carbon_armor_item,<B>heavy_plasma_cannon_item,inf_laser_sniper_item,inf_laser_sniper_item,heavy_rotary_cannon_item</B></ss:Data></Cell>
@@ -292,14 +292,14 @@
     <Cell ss:StyleID="s64"><Data ss:Type="String">integrators_main_4</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Lgn_rev:2, Lgn_repair_drones:2, Lgn_wolfpack:2, Int_erasers:2, Int_smashers:2, Int_harvesters:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_m113@m113_hmg_carbon,Res_dozer@dozer_cage_steel_armor,Int_heavy_guntruck_tractor:2, Int_heavy_guntruck@int_gntrck_atgm&amp;rotary_cannon:2, Int_heavy_guntruck@int_gntrck_ffar&amp;rotary_cannon:2, Int_heavy_guntruck@int_gntrck_stinger&amp;rotary_cannon:2, Int_heavy_guntruck@int_gntrck_plasma_howitzer:2, Lgn_tank:2,lgn_tank_plasma:2, Madrobot, Lgn_artillery:3</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_light_platform@Res_light_plt_plasma, Res_heavy_platform@Res_heavy_plt_cage_steel_cannon&amp;hmg,Res_heavy_platform@Res_heavy_plt_railcannon,Fnd_stryker@Stryker_ceramic_hmg,Lgn_platform_ammunition:2, Lgn_stationary_turret:2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_light_platform@Res_light_plt_plasma, Res_heavy_platform@Res_heavy_plt_cage_steel_cannon&amp;hmg,Res_heavy_platform@Res_heavy_plt_railcannon,Res_heavy_platform@Res_heavy_plt_howitzer&amp;plasma_hmg, Fnd_stryker@Stryker_ceramic_hmg,Lgn_platform_ammunition:2, Lgn_stationary_turret:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Lgn_HK_aerial:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">fnd_abrams_carbon_armor_item:2,fnd_bradley_blocks_armor_item,m113_ceramic_armor_item,fnd_stryker_carbon_armor_item,m113_carbon_armor_item,mounted_minigun_item,light_plasma_cannon_item,mount_slot_item:3,inf_plasma_rifle_item:3,inf_plasma_shotgun_item:2,inf_plasma_mg_item,tow_slot_item:2,bradley_engine_upgrade_item,m113_engine_upgrade_item,heavy_twinplasma_cannon_item,res_truck_cage_steel_armor_item,pass_trailer_cage_steel_armor_item,m113_carbon_armor_item,heavy_platform_cage_steel_armor_item,dozer_engine_upgrade_item,dozer_cage_steel_armor_item,,light_platform_howitzer_slot_item,light_platform_howitzer_item,mounted_atgm_launcher_item,mounted_plasma_recoilless_gun_item,fnd_bradley_carbon_armor_item,res_van_steel_armor_item,fnd_stryker_carbon_armor_item,inf_fmg172_item:4,inf_smaw_item:2,abrams_engine_upgrade_item,bradley_engine_upgrade_item,m109_engine_upgrade_item,hemtt_engine_upgrade_item,fnd_abrams_ceramic_armor_item,fnd_bradley_carbon_armor_item,heavy_plasma_cannon_item,inf_laser_sniper_item,inf_laser_sniper_item,heavy_rotary_cannon_item:3</Data></Cell>
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">res_forward_post_0</Data></Cell>
     <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:1, Res_heavy_weapon_squad:1, Res_technicians:2,Mercenaries:3</Data></Cell>
-    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_heavy_platform@Res_heavy_plt_howitzer, Res_light_platform@Res_light_plt_howitzer:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_van,Res_guntruck:2,Res_light_platform,Res_truck_tractor@Res_truck_tractor_cage_steel_hmg</Data></Cell>
     <Cell ss:StyleID="s66"/>
     <Cell><Data ss:Type="String">dozer_cage_steel_armor_item,res_truck_cage_steel_armor_item,dozer_engine_upgrade_item,junk_armor_item:2,mount_slot_item:2, inf_m4_item:2,pass_trailer_cannon_slot_item,res_guntruck_steel_armor_item,res_guntruck_engine_upgrade_item,inf_rpg7_item,pass_trailer_steel_armor_item</Data></Cell>
@@ -307,7 +307,7 @@
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">integrators_scavengers_1</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Lgn_wolfpack</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_m113</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_m113, Fnd_m109</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_hamvee</Data></Cell>
     <Cell ss:StyleID="s66"/>
     <Cell ss:StyleID="s66"><Data ss:Type="String">fnd_bradley_blocks_armor_item,m113_ceramic_armor_item,fnd_stryker_carbon_armor_item,m113_carbon_armor_item,mounted_minigun_item,light_plasma_cannon_item,inf_plasma_rifle_item:2,inf_plasma_shotgun_item:2,inf_plasma_mg_item,tow_slot_item:2,bradley_engine_upgrade_item,m113_engine_upgrade_item,heavy_twinplasma_cannon_item,mounted_atgm_launcher_item,mounted_plasma_recoilless_gun_item,fnd_stryker_carbon_armor_item,inf_fmg172_item,inf_smaw_item:2,abrams_engine_upgrade_item,bradley_engine_upgrade_item,hemtt_engine_upgrade_item, heavy_rotary_cannon_item</Data></Cell>
