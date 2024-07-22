@@ -383,7 +383,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">can_hack_robots</Data></Cell>
-    <Cell><Data ss:Type="String">Fnd_engineers,Int_pioneers,Cart_templars,Vlad_character,Sintu_character</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_engineers,Int_erasers,Int_harvesters,Int_pioneers,Cart_templars,Vlad_character,Sintu_character</Data></Cell>
     <Cell><Data ss:Type="String">Common_hacker</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_hack.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
