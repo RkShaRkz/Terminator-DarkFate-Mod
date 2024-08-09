@@ -201,7 +201,7 @@
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">vega_1_m</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Fnd_infantry, Fnd_engineers, Fnd_car_crew, Mar_looters</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:2, Fnd_infantry, Fnd_engineers, Fnd_car_crew:2, Fnd_tank_crew:2, Mar_looters</Data></Cell>
     <Cell ss:StyleID="s66"/>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_guntruck@Res_guntruck_steel_recoilless, Res_light_platform, Fnd_hamvee@Hamvee_gl_mk19_steel_armor,Fnd_hamvee,Fnd_stryker,Fnd_m113</Data></Cell>
     <Cell ss:StyleID="s66"/>
@@ -225,7 +225,7 @@
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">tortuga_3</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Fnd_car_crew:5, Fnd_tank_crew:5, Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2, Mercenaries:2, Cart_militia:3, Cart_bandidos:2, Cart_snipers:2, Cart_heavy_weapon_squad:2, Res_technicians:4, Cart_rpg_squad:2, Cart_templars:2, Mar_looters</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Fnd_car_crew:5, Fnd_tank_crew:5, Res_militia:4, Res_rpg_squad:4, Res_heavy_weapon_squad:2, Res_technicians:5, Res_guerillas:2, Res_marksmans:2, Mercenaries:2, Cart_militia:3, Cart_bandidos:2, Cart_snipers:2, Cart_heavy_weapon_squad:2, Res_technicians:4, Cart_rpg_squad:2, Cart_templars:2, Mar_looters, Fnd_pilots:2, Fnd_tank_crew:2</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_dozer@dozer_hmg_steel_upgrade, Fnd_bradley, fnd_m109, Fnd_stryker</Data></Cell>
     <Cell ss:StyleID="s65"><Data ss:Type="String">Cartel_panhard:2,Fnd_hamvee@Hamvee_hmg_cartel_armor:3,truck_transport@truck_transport_cartel_armor:2,Res_light_platform:2, Res_light_platform@Res_light_plt_junk_howitzer:2, Res_heavy_platform,Res_van:3,Res_guntruck:4, Res_truck_tractor:2, Res_fuel_station_trailer,Res_supply_station_trailer,Res_passenger_trailer,Fnd_HIMARS:3</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Res_Iroquois, Fnd_blackhawk</Data></Cell>
