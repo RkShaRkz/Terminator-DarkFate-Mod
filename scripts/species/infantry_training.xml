@@ -292,7 +292,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell ss:StyleID="s64"><Data ss:Type="String">hand_grenade</Data></Cell>
-    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_militia,Res_marksmans,Res_heavy_weapon_squad,Res_rpg_squad,Fnd_pilots,Fnd_missile_squad,Fnd_snipers,Fnd_car_crew,Fnd_tank_crew,Int_erasers,Cart_snipers,Cart_heavy_weapon_squad,Cart_templars,Cart_rpg_squad,Cart_militia,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Mar_looters,Sintu_character,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Res_preacher_heavy_weapon_squad</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_militia,Res_marksmans,Res_heavy_weapon_squad,Res_rpg_squad,Fnd_pilots,Fnd_missile_squad,Fnd_snipers,Fnd_car_crew,Fnd_tank_crew,Int_erasers,Cart_snipers,Cart_heavy_weapon_squad,Cart_rpg_squad,Cart_militia,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Mar_looters,Sintu_character,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Res_preacher_heavy_weapon_squad</Data></Cell>
     <Cell ss:StyleID="s70"><Data ss:Type="String">Common_HG</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_grenade.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
@@ -443,7 +443,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">body_armor</Data></Cell>
-    <Cell><Data ss:Type="String">Res_guerillas,Res_militia,Fnd_infantry,Int_harvesters,Int_smashers,Cart_militia,Cart_bandidos,Cart_rpg_squad,Mar_goons,Mercenaries</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guerillas,Res_militia,Fnd_infantry,Int_harvesters,Int_smashers,Cart_militia,Cart_bandidos,Cart_rpg_squad,Cart_templars,Mar_goons,Mercenaries</Data></Cell>
     <Cell><Data ss:Type="String">Common_body_armor</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_extra_armor.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
