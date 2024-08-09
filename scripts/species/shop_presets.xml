@@ -298,10 +298,10 @@
    </Row>
    <Row ss:AutoFitHeight="0">
     <Cell ss:StyleID="s64"><Data ss:Type="String">res_forward_post_0</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:1, Res_heavy_weapon_squad:1, Res_technicians:2,Mercenaries:3</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_heavy_platform@Res_heavy_plt_howitzer, Res_light_platform@Res_light_plt_howitzer:2</Data></Cell>
-    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_van,Res_guntruck:2,Res_light_platform,Res_truck_tractor@Res_truck_tractor_cage_steel_hmg</Data></Cell>
-    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia:2, Res_rpg_squad:1, Res_heavy_weapon_squad:1, Res_technicians:10,Mercenaries:3, Fnd_car_crew:5, Fnd_tank_crew:5, Fnd_pilots:5</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_heavy_platform@Res_heavy_plt_howitzer, Res_light_platform@Res_light_plt_howitzer:2, Fnd_abrams:2, Fnd_bradley:2, Fnd_stryker:2, Fnd_m109:2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Res_van,Res_guntruck:2,Res_light_platform,Res_truck_tractor@Res_truck_tractor_cage_steel_hmg, Fnd_HIMARS, Fnd_hamvee:2</Data></Cell>
+    <Cell ss:StyleID="s66"><Data ss:Type="String">Fnd_blackhawk:2, Res_Iroquois:2</Data></Cell>
     <Cell><Data ss:Type="String">dozer_cage_steel_armor_item,res_truck_cage_steel_armor_item,dozer_engine_upgrade_item,junk_armor_item:2,mount_slot_item:2, inf_m4_item:2,pass_trailer_cannon_slot_item,res_guntruck_steel_armor_item,res_guntruck_engine_upgrade_item,inf_rpg7_item,pass_trailer_steel_armor_item</Data></Cell>
    </Row>
    <Row ss:AutoFitHeight="0">
