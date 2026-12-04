@@ -1,0 +1,57 @@
+# ==========================================
+# Vanilla Reference & Raw Game Archives
+# ==========================================
+# Keep your mod's basis/ tracked, but ignore vanilla reference dumps & raw archives
+basis_vanilla/
+unpacked/
+*.pak
+
+# ==========================================
+# Media & Video Files
+# ==========================================
+# Ignore large video files (cutscenes, previews, recordings)
+*.mp4
+
+# ==========================================
+# Modding Tools & Editor Artifacts
+# ==========================================
+# Terminator ToolSet / community tool backups & caches
+Terminator_ToolSet/
+ToolSetLibs/
+*.bak
+*.backup
+*.orig
+*_backup.*
+
+# Excel / WPS Office lock & temp files (for unit XML table editing)
+~$*.xml
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# ==========================================
+# IDE & Text Editor Folders
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Build, Packaging & Archives
+# ==========================================
+# Ignore zipped release builds
+*.zip
+*.7z
+*.rar
+dist/
+build/
+release/
+
+# ==========================================
+# OS & System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
