@@ -1599,7 +1599,7 @@
     <Cell ss:StyleID="s79"><Data ss:Type="String">0.8</Data></Cell>
     <Cell ss:StyleID="s80"><Data ss:Type="String">4</Data></Cell>
     <Cell ss:StyleID="s80"><Data ss:Type="String">11</Data></Cell>
-    <Cell ss:StyleID="s71"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ammunition_recharge</Data></Cell>
     <Cell ss:StyleID="s77"><Data ss:Type="String">hasCaptain,passengersSeeAround</Data></Cell>
     <Cell ss:StyleID="s71"/>
     <Cell ss:StyleID="s71"/>
@@ -1611,7 +1611,7 @@
     <Cell ss:StyleID="s88"><Data ss:Type="String">215</Data></Cell>
     <Cell ss:StyleID="s88"><Data ss:Type="Number">25</Data></Cell>
     <Cell ss:StyleID="s88"><Data ss:Type="String">12</Data></Cell>
-    <Cell ss:StyleID="s81"><Data ss:Type="String">900</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">1250</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="Number">800</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="Number">800</Data></Cell>
     <Cell ss:StyleID="s71"><Data ss:Type="Number">800</Data></Cell>
