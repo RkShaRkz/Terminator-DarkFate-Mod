@@ -512,7 +512,7 @@
   </Style>
  </Styles>
  <Worksheet ss:Name="tanks">
-  <Table ss:ExpandedColumnCount="112" ss:ExpandedRowCount="31" x:FullColumns="1"
+  <Table ss:ExpandedColumnCount="112" ss:ExpandedRowCount="32" x:FullColumns="1"
    x:FullRows="1" ss:StyleID="s62" ss:DefaultColumnWidth="51"
    ss:DefaultRowHeight="12.5625">
    <Column ss:StyleID="s63" ss:AutoFitWidth="0" ss:Width="138"/>
@@ -1064,6 +1064,117 @@
     <Cell ss:StyleID="s64"><Data ss:Type="String">4</Data></Cell>
     <Cell ss:StyleID="s106"><Data ss:Type="String">artillery</Data></Cell>
     <Cell ss:StyleID="s64"><Data ss:Type="String">noCrew,hasCaptain,empVulnerable,noFuelIndication,noRefuel</Data></Cell>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s107"><Data ss:Type="Number">120</Data></Cell>
+    <Cell ss:StyleID="s107"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s107"><Data ss:Type="Number">420</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">directed</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s76"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">100</Data></Cell>
+    <Cell ss:StyleID="s78"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">4500</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s78"><Data ss:Type="String">0</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">0</Data></Cell>
+    <Cell><Data ss:Type="String">150</Data></Cell>
+    <Cell><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s108"><Data ss:Type="String">lgn_artillery_plasma</Data></Cell>
+    <Cell ss:StyleID="s82"><Data ss:Type="String">ammo_hw_plasma:48</Data></Cell>
+    <Cell ss:StyleID="s99"><Data ss:Type="String">lgn_artillery_legs,lgn_artillery_turret,lgn_artillery_gun,lgn_artillery_head</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">military</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">legs</Data></Cell>
+    <Cell ss:StyleID="s109"/>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">medium_vehicle</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">11</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="String">artillery</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">tank</Data></Cell>
+    <Cell ss:StyleID="s86"><Data ss:Type="String">Lgn_repair_drones</Data></Cell>
+    <Cell ss:StyleID="s86"/>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">UnitTypeIcon\vehicle_enemy</Data></Cell>
+    <Cell ss:StyleID="s84"><Data ss:Type="String">UnitTypeIcon\vehicle_player</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">UnitTypeIcon\vehicle_ally</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">UnitTypeIcon\vehicle_neutral</Data></Cell>
+    <Cell ss:StyleID="s80"><Data ss:Type="String">UnitTypeIcon\vehicle_abandoned</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">models/vehicles/lgn_artillery_chassis.model</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">legio_art</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="String">tank</Data></Cell>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s84"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">yes</Data></Cell>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s79"/>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">scripts/species/animations_trm_artillery</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">blast/destroy_sound/electric.wav,blast/destroy_sound/4.wav</Data></Cell>
+    <Cell ss:StyleID="s87"><Data ss:Type="String">decals/a_vehicle_burned_1.material</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">6,25</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="Number">390</Data></Cell>
+    <Cell ss:StyleID="s88"><Data ss:Type="String">2-5:he100,25-35:he900 7:ap200 25-35:fl300</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">3,25</Data></Cell>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">textures/light_flash_sprite.dds:e06cf0</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">12:0.4:0.25</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">25:0.26; 40:0.22; 70:0.22; 120:0</Data></Cell>
+    <Cell ss:StyleID="s89"><Data ss:Type="String">dstr_tank,dstr_nuke</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">destruction_tank_lgn_1,destruction_nuke</Data></Cell>
+    <Cell><Data ss:Type="String">torso</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">suspended_emp_artillery</Data></Cell>
+    <Cell ss:Index="101" ss:StyleID="s64"><Data ss:Type="String">vehicles_icons_small\lgn_artillery</Data></Cell>
+    <Cell ss:StyleID="s111"><Data ss:Type="String">tank_SAU</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">vehicles_icons_big\lgn_artillery</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">preview_config/fnd_m109.config</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">models\vehicles\armor_damage_indicator\armor_damage_lgn_artillery.model </Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s72"/>
+    <Cell><Data ss:Type="String">0</Data></Cell>
+    <Cell><Data ss:Type="String">99</Data></Cell>
+    <Cell ss:Index="111" ss:StyleID="s105"><Data ss:Type="String">tech/robot.wav&lt;40-170;30-100&gt;</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="15">
+    <Cell ss:StyleID="s69"><Data ss:Type="String">Lgn_artillery_custom</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">20</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">5</Data></Cell>
+    <Cell><Data ss:Type="String">heavy</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">4</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">1</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">0.9</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">0.5</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="Number">2.2999999999999998</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">0</Data></Cell>
+    <Cell ss:StyleID="s64"/>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">10</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">10</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">0.02</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">0.35</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">1</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">4</Data></Cell>
+    <Cell ss:StyleID="s106"><Data ss:Type="String">artillery</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">hasCaptain,empVulnerable,noFuelIndication,noRefuel</Data></Cell>
     <Cell ss:StyleID="s64"/>
     <Cell ss:StyleID="s64"/>
     <Cell ss:StyleID="s64"><Data ss:Type="Number">100</Data></Cell>
@@ -2423,7 +2534,7 @@
     <Cell ss:StyleID="s73"><Data ss:Type="String">1</Data></Cell>
     <Cell ss:StyleID="s64"><Data ss:Type="String">2</Data></Cell>
     <Cell ss:StyleID="s106"/>
-    <Cell ss:StyleID="s64"><Data ss:Type="String">noCrew,noFuelIndication,noRefuel,hasCaptain</Data></Cell>
+    <Cell ss:StyleID="s64"><Data ss:Type="String">noFuelIndication,noRefuel,hasCaptain</Data></Cell>
     <Cell ss:StyleID="s64"/>
     <Cell ss:StyleID="s64"/>
     <Cell ss:StyleID="s64"><Data ss:Type="String">420</Data></Cell>
