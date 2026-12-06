@@ -282,7 +282,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell ss:StyleID="s64"><Data ss:Type="String">heavy_smoke_grenade</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians,Fnd_engineers,Int_pioneers,Int_smashers,Cart_heavy_weapon_squad,Cart_templars,Mar_hmg_squad,Mar_looters,Vlad_character,Mercenaries</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians,Fnd_engineers,Int_pioneers,Int_smashers,Cart_heavy_weapon_squad,Cart_templars,Cart_battle_sisters,Mar_hmg_squad,Mar_looters,Vlad_character,Mercenaries</Data></Cell>
     <Cell><Data ss:Type="String">Common_heavy_smoke</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_heavy_smoke_grenade.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
@@ -292,7 +292,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell ss:StyleID="s64"><Data ss:Type="String">hand_grenade</Data></Cell>
-    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_militia,Res_marksmans,Res_heavy_weapon_squad,Res_rpg_squad,Fnd_pilots,Fnd_missile_squad,Fnd_snipers,Fnd_car_crew,Fnd_tank_crew,Int_erasers,Cart_snipers,Cart_heavy_weapon_squad,Cart_templars,Cart_rpg_squad,Cart_militia,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Mar_looters,Sintu_character,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Res_preacher_heavy_weapon_squad</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Res_militia,Res_marksmans,Res_heavy_weapon_squad,Res_rpg_squad,Fnd_pilots,Fnd_missile_squad,Fnd_snipers,Fnd_car_crew,Fnd_tank_crew,Int_erasers,Cart_snipers,Cart_heavy_weapon_squad,Cart_rpg_squad,Cart_militia,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Mar_looters,Sintu_character,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Res_preacher_heavy_weapon_squad</Data></Cell>
     <Cell ss:StyleID="s70"><Data ss:Type="String">Common_HG</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_grenade.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
@@ -302,7 +302,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell ss:StyleID="s64"><Data ss:Type="String">emp_grenade</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians,Res_guerillas,Fnd_engineers,Fnd_rangers,Int_pioneers,Int_smashers,Cart_templars,Cart_heavy_weapon_squad,Mar_hmg_squad,Mar_looters,Vlad_character,Sintu_character,Mercenaries</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_technicians,Res_guerillas,Fnd_engineers,Fnd_rangers,Int_pioneers,Int_smashers,Cart_templars,Cart_battle_sisters,Cart_heavy_weapon_squad,Mar_hmg_squad,Mar_looters,Vlad_character,Sintu_character,Mercenaries,Lgn_repair_drones</Data></Cell>
     <Cell><Data ss:Type="String">Common_EMP</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_emp_grenade.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
@@ -333,7 +333,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">ammo_multiplier</Data></Cell>
-    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia,Res_rpg_squad,Res_guerillas,Res_marksmans,Res_heavy_weapon_squad,Fnd_snipers,Fnd_missile_squad,Fnd_infantry,Fnd_rangers,Int_erasers,Int_harvesters,Int_smashers,Cart_templars,Cart_snipers,Cart_heavy_weapon_squad,Cart_rpg_squad,Cart_militia,Cart_bandidos,Sintu_character,Res_preacher_heavy_weapon_squad,Mar_goons,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Mar_looters,Mercenaries</Data></Cell>
+    <Cell ss:StyleID="s65"><Data ss:Type="String">Res_militia,Res_rpg_squad,Res_guerillas,Res_marksmans,Res_heavy_weapon_squad,Fnd_snipers,Fnd_missile_squad,Fnd_infantry,Fnd_rangers,Int_erasers,Int_harvesters,Int_smashers,Cart_templars,Cart_battle_sisters,Cart_snipers,Cart_heavy_weapon_squad,Cart_rpg_squad,Cart_militia,Cart_bandidos,Sintu_character,Res_preacher_heavy_weapon_squad,Mar_goons,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Mar_looters,Mercenaries</Data></Cell>
     <Cell><Data ss:Type="String">Common_ammo_multiplier</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_extra_ammo.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
@@ -373,7 +373,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell ss:StyleID="s64"><Data ss:Type="String">can_disarm_mines</Data></Cell>
-    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_rangers,Res_guerillas</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fnd_rangers,Res_guerillas,Cart_battle_sisters,Lgn_repair_drones</Data></Cell>
     <Cell><Data ss:Type="String">Common_engineer</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_mine_detector.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
@@ -383,7 +383,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">can_hack_robots</Data></Cell>
-    <Cell><Data ss:Type="String">Fnd_engineers,Int_erasers,Int_harvesters,Int_pioneers,Mar_looters,Vlad_character,Sintu_character</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_engineers,Int_erasers,Int_harvesters,Int_pioneers,Mar_looters,Cart_battle_sisters,Vlad_character,Sintu_character,Lgn_repair_drones</Data></Cell>
     <Cell><Data ss:Type="String">Common_hacker</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_hack.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
@@ -393,7 +393,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">can_explode_reactors</Data></Cell>
-    <Cell><Data ss:Type="String">Res_technicians,Int_pioneers,Cart_heavy_weapon_squad,Mar_looters,Fnd_tank_crew_bigbob_character,Mercenaries</Data></Cell>
+    <Cell><Data ss:Type="String">Res_technicians,Int_pioneers,Cart_heavy_weapon_squad,Mar_looters,Fnd_tank_crew_bigbob_character,Mercenaries,Lgn_repair_drones</Data></Cell>
     <Cell><Data ss:Type="String">Common_explode_reactors</Data></Cell>
     <Cell ss:StyleID="s70"><Data ss:Type="String">ui/pictures/inventory/trng_mine_vehicles.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
@@ -433,7 +433,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">accelerated_aiming</Data></Cell>
-    <Cell><Data ss:Type="String">Res_rpg_squad,Res_militia,Res_marksmans,Res_heavy_weapon_squad,Fnd_rangers,Fnd_snipers,Fnd_missile_squad,Fnd_infantry,Int_erasers,Int_harvesters,Int_smashers,Cart_rpg_squad,Cart_snipers,Cart_militia,Cart_bandidos,Mar_goons,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Sintu_character,Res_preacher_heavy_weapon_squad</Data></Cell>
+    <Cell><Data ss:Type="String">Res_rpg_squad,Res_militia,Res_marksmans,Res_heavy_weapon_squad,Fnd_rangers,Fnd_snipers,Fnd_missile_squad,Fnd_infantry,Int_erasers,Int_harvesters,Int_smashers,Cart_rpg_squad,Cart_snipers,Cart_militia,Cart_bandidos,Cart_battle_sisters,Mar_goons,Mar_snipers,Mar_hmg_squad,Mar_rpg_squad,Sintu_character,Res_preacher_heavy_weapon_squad</Data></Cell>
     <Cell><Data ss:Type="String">Common_accelerated_aiming</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_shooting.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
@@ -443,7 +443,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">body_armor</Data></Cell>
-    <Cell><Data ss:Type="String">Res_guerillas,Res_militia,Fnd_infantry,Int_harvesters,Int_smashers,Cart_militia,Cart_bandidos,Cart_rpg_squad,Mar_goons,Mercenaries</Data></Cell>
+    <Cell><Data ss:Type="String">Res_guerillas,Res_militia,Fnd_infantry,Int_harvesters,Int_smashers,Cart_militia,Cart_bandidos,Cart_rpg_squad,Cart_templars,Mar_goons,Mercenaries</Data></Cell>
     <Cell><Data ss:Type="String">Common_body_armor</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_extra_armor.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
@@ -473,7 +473,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">accelerated_deploy</Data></Cell>
-    <Cell><Data ss:Type="String">Res_heavy_weapon_squad,Fnd_missile_squad,Int_smashers,Cart_rpg_squad,Mar_hmg_squad,Res_preacher_heavy_weapon_squad</Data></Cell>
+    <Cell><Data ss:Type="String">Res_heavy_weapon_squad,Fnd_missile_squad,Int_smashers,Cart_rpg_squad,Cart_battle_sisters,Mar_hmg_squad,Res_preacher_heavy_weapon_squad</Data></Cell>
     <Cell><Data ss:Type="String">Common_accelerated_deploy</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_setup.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
@@ -483,7 +483,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">accelerated_vehicle_deploy</Data></Cell>
-    <Cell><Data ss:Type="String">Res_technicians,Int_pioneers,Cart_bandidos,Fnd_tank_crew_vaskes_character</Data></Cell>
+    <Cell><Data ss:Type="String">Res_technicians,Int_pioneers,Cart_bandidos,Fnd_tank_crew_vaskes_character,Lgn_repair_drones</Data></Cell>
     <Cell><Data ss:Type="String">Common_accelerated_vehicle_deploy</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_setup_vehicle.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">300</Data></Cell>
@@ -493,7 +493,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">increased_damage</Data></Cell>
-    <Cell><Data ss:Type="String">Fnd_snipers,Int_erasers,Int_smashers,Cart_snipers,Sintu_character,Mar_goons,Mar_snipers,Mercenaries</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_snipers,Int_erasers,Int_smashers,Cart_snipers,Cart_battle_sisters,Sintu_character,Mar_goons,Mar_snipers,Mercenaries</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Common_increased_gun_damage</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">ui/pictures/inventory/trng_extra_damage.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
@@ -534,7 +534,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">increased_vehicle_velocity</Data></Cell>
-    <Cell><Data ss:Type="String">Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Cart_bandidos,Mar_snipers,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Cart_bandidos,Mar_snipers,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Lgn_repair_drones</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Common_experienced_driver</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_drive.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
@@ -544,7 +544,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">accelerated_vehicle_aiming</Data></Cell>
-    <Cell><Data ss:Type="String">Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Cart_bandidos,Mar_snipers,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Cart_bandidos,Mar_snipers,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Lgn_repair_drones</Data></Cell>
     <Cell><Data ss:Type="String">Common_accelerated_vehicle_aiming</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">ui/pictures/inventory/trng_faster_shooting_vehicle.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">500</Data></Cell>
@@ -554,7 +554,7 @@
    </Row>
    <Row ss:AutoFitHeight="0" ss:Height="15.75">
     <Cell><Data ss:Type="String">accelerated_repairing</Data></Cell>
-    <Cell><Data ss:Type="String">Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Int_pioneers,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character</Data></Cell>
+    <Cell><Data ss:Type="String">Fnd_car_crew,Fnd_pilots,Fnd_tank_crew,Int_pioneers,Fnd_tank_crew_vaskes_character,Fnd_tank_crew_bigbob_character,Lgn_repair_drones</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="String">Common_accelerated_repair</Data></Cell>
     <Cell><Data ss:Type="String">ui/pictures/inventory/trng_faster_repair.dds</Data></Cell>
     <Cell ss:StyleID="s66"><Data ss:Type="Number">200</Data></Cell>
