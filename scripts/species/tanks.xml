@@ -2666,7 +2666,7 @@
     <Cell ss:StyleID="s77"><Data ss:Type="String">0</Data></Cell>
     <Cell><Data ss:Type="String">150</Data></Cell>
     <Cell><Data ss:Type="Number">50</Data></Cell>
-    <Cell ss:StyleID="s81"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s81"><Data ss:Type="Number">10000</Data></Cell>
     <Cell ss:StyleID="s79"/>
     <Cell ss:StyleID="s79"/>
     <Cell ss:StyleID="s108"><Data ss:Type="String">madrobot_plasma,madrobot_rotary_cannon_front,madrobot_rotary_cannon_rear,madrobot_atgm,madrobot_stinger,madrobor_heavy_rockets_1,madrobor_heavy_rockets_2,madrobor_ffar,madrobot_smoke_launchers</Data></Cell>
